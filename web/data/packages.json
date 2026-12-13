@@ -1,0 +1,10383 @@
+[
+ {
+  "obf_package": "com",
+  "class_count": 28858,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "org",
+  "class_count": 707,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tv",
+  "class_count": 360,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rx",
+  "class_count": 319,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jd",
+  "class_count": 306,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c",
+  "class_count": 258,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cn",
+  "class_count": 230,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m",
+  "class_count": 83,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "up",
+  "class_count": 73,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rl0",
+  "class_count": 70,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sun",
+  "class_count": 70,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kl0",
+  "class_count": 67,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ke",
+  "class_count": 55,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f80",
+  "class_count": 49,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "io",
+  "class_count": 49,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vm0",
+  "class_count": 39,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y00",
+  "class_count": 37,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e40",
+  "class_count": 36,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zs",
+  "class_count": 36,
+  "semantic_package": "com.jd.security.jdguard.env",
+  "restored_java": 16,
+  "status": "restored"
+ },
+ {
+  "obf_package": "j40",
+  "class_count": 35,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sd0",
+  "class_count": 33,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g1",
+  "class_count": 29,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d80",
+  "class_count": 28,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jm0",
+  "class_count": 26,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mk",
+  "class_count": 26,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o7",
+  "class_count": 26,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g3",
+  "class_count": 25,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "de",
+  "class_count": 24,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "im",
+  "class_count": 23,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mw",
+  "class_count": 23,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ag",
+  "class_count": 22,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ao0",
+  "class_count": 22,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lf",
+  "class_count": 22,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qy",
+  "class_count": 22,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mm",
+  "class_count": 21,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yf",
+  "class_count": 21,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zf",
+  "class_count": 21,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ml",
+  "class_count": 20,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w30",
+  "class_count": 20,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cg",
+  "class_count": 19,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jd0",
+  "class_count": 19,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q7",
+  "class_count": 19,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a2",
+  "class_count": 18,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "de0",
+  "class_count": 18,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lw",
+  "class_count": 18,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sa",
+  "class_count": 18,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wl",
+  "class_count": 18,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mx",
+  "class_count": 17,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oy",
+  "class_count": 17,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ta",
+  "class_count": 17,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ze0",
+  "class_count": 17,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a6",
+  "class_count": 16,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "am",
+  "class_count": 16,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f10",
+  "class_count": 16,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tf",
+  "class_count": 16,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j70",
+  "class_count": 15,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nf",
+  "class_count": 15,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rh0",
+  "class_count": 15,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wn0",
+  "class_count": 15,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k00",
+  "class_count": 14,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ol0",
+  "class_count": 14,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r8",
+  "class_count": 14,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sl0",
+  "class_count": 14,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tc0",
+  "class_count": 14,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c2",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ml0",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mt",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n3",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qs",
+  "class_count": 13,
+  "semantic_package": "com.jd.security.jdguard.body",
+  "restored_java": 3,
+  "status": "restored"
+ },
+ {
+  "obf_package": "t8",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "um",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vn0",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xs",
+  "class_count": 13,
+  "semantic_package": "com.jd.security.jdguard.request",
+  "restored_java": 17,
+  "status": "restored"
+ },
+ {
+  "obf_package": "y0",
+  "class_count": 13,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b5",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b9",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "br",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dh0",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gf",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hj",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v4",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vm",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w8",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z4",
+  "class_count": 12,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ar",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gh",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gz",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ha",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ht",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ie0",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lm",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "no0",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ow",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r2",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t4",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "va",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vj",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x3",
+  "class_count": 11,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b50",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f60",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gg",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gh0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "je0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jf",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kb0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ki0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ng0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o20",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "su",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u20",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ue",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vn",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y30",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yj0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ym",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zc0",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zv",
+  "class_count": 10,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ca0",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dl",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dn0",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f4",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h60",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j00",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j80",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ko0",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pi",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rw",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sa0",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vh0",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w3",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y50",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z00",
+  "class_count": 9,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a70",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c3",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c40",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ck0",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f1",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ho0",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ij0",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ma",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n80",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ni",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oq",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p9",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pk",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pm",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rl",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s9",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sg",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sm",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sx",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uw",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vh",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vx",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wf",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wq",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y4",
+  "class_count": 8,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ak0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b20",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b30",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bb",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bf0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bi",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bi0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cr",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e10",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fm0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gr",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h1",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h80",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "id0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j5",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "js",
+  "class_count": 7,
+  "semantic_package": "com.jd.security.jdguard.config",
+  "restored_java": 12,
+  "status": "restored"
+ },
+ {
+  "obf_package": "k",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kt",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ls",
+  "class_count": 7,
+  "semantic_package": "com.jd.security.jdguard.handler",
+  "restored_java": 7,
+  "status": "restored"
+ },
+ {
+  "obf_package": "mj",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oe0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oj0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "or",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ps",
+  "class_count": 7,
+  "semantic_package": "com.jd.security.jdguard.provider",
+  "restored_java": 7,
+  "status": "restored"
+ },
+ {
+  "obf_package": "q8",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qx",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r3",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r80",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rn",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s3",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sh",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ug0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uh0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ui0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uj0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ul",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uz",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v6",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vg",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vk",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vo",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wr",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x8",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xh0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xr",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y8",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zg0",
+  "class_count": 7,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "aj",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bg0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bo",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bt",
+  "class_count": 6,
+  "semantic_package": "com.jd.security.jdguard.log",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "c0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ch0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ci",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ck",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cs",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ct",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d50",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "db0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eb0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "el",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ex",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f30",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fb",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ff0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fj0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g4",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gf0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gu",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gx",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h70",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h9",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i40",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ih0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "iy",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j8",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k3",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kv",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kw",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l9",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lj",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mc0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "md0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "on0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oo",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p2",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r00",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rd",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ru",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s2",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s20",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s8",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "so",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t50",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t70",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tj",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tm0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u10",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ub0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ut",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v7",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v8",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w60",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w90",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wd0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wv",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x10",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x70",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xl0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y40",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yh0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yl0",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yr",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yt",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z80",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z90",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zk",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zo",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zz",
+  "class_count": 6,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a80",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "an0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b2",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b4",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bg",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c90",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "co",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e30",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eg0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eo",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "er",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f3",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fu",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g30",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ga",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gi0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gq",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gt",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hd0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i5",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i80",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ja0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jh",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lv",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ly",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m10",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m3",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m8",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mn",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ms",
+  "class_count": 5,
+  "semantic_package": "com.jd.security.jdguard.store",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "n0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ni0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nn",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nt",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nu",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o3",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o40",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o90",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ob0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "od0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oh",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oi0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pa",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pc0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pd0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pg0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pm0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q40",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qj0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qp",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r70",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ra",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rm",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rq",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rs",
+  "class_count": 5,
+  "semantic_package": "com.jd.security.jdguard.uuid",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "s0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s7",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sc0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "se0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sj",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t10",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u2",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ua",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "us",
+  "class_count": 5,
+  "semantic_package": "com.jd.security.jdguard.scene",
+  "restored_java": 9,
+  "status": "restored"
+ },
+ {
+  "obf_package": "v70",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x4",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xn0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xz",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y3",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yl",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zb",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zb0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zf0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zh0",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zr",
+  "class_count": 5,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a00",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a40",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a60",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ag0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ah0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "al",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "at",
+  "class_count": 4,
+  "semantic_package": "com.jd.security.jdguard.fingerprint",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "aw",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ax",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ay",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b10",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bh0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bk",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bk0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bm0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c4",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c50",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c80",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "da0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "di",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dm0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ds",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dx",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dy",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e20",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e3",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e5",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e9",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ea0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ee",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ef",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ef0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "en",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eu",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fd0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ft",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g00",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gg0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gj",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gl0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gm",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gp",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h20",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h4",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "he",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hf",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hh",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hk",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i3",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i8",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ir",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j20",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jg",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jq",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jy",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k10",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ki",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kj",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "km",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ks",
+  "class_count": 4,
+  "semantic_package": "com.jd.security.jdguard.module",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "l1",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l40",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lu",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lz",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m40",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mf0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mg0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mj0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mo0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mu",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "my",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n10",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nm",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nm0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nq",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ns",
+  "class_count": 4,
+  "semantic_package": "com.jd.security.jdguard.dynamic",
+  "restored_java": 8,
+  "status": "restored"
+ },
+ {
+  "obf_package": "nv",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "om",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "op",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p1",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p4",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pw",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "px",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q10",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q70",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qa0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qr",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qu",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rh",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rj0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rz",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s40",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s50",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "st",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t2",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tb",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tg",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tl",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tt",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u00",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u40",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u50",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u70",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u9",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ua0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "un0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uq",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v10",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v2",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v5",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vg0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vt",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w80",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w9",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wc0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "we0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wg0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wi",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wk",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x6",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x9",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xt",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yb",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ye0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yf0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yz",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zn0",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zx",
+  "class_count": 4,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a1",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a5",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a50",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ab0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ac0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "am0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "as",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b1",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b3",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b70",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b8",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b80",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bb0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bh",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bl",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bm",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bq",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bv",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c10",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c5",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c9",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cb",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ce0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cm0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cn0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d4",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e80",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ee0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ei0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eo0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fa0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fr",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ga0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gb",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gi",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gl",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gn",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h90",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hf0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hl0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hm",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hs",
+  "class_count": 3,
+  "semantic_package": "com.jd.security.jdguard.sign",
+  "restored_java": 2,
+  "status": "restored"
+ },
+ {
+  "obf_package": "hy",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i00",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i10",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i70",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ia0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ij",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "il0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "im0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "is",
+  "class_count": 3,
+  "semantic_package": "com.jd.security.jdguard.scheduler",
+  "restored_java": 6,
+  "status": "restored"
+ },
+ {
+  "obf_package": "iu",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j3",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jl",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jm",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ju",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jw",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k4",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k9",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kd0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ke0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kg0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kh",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ku",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ky",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kz",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "la0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lb",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "le",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lq",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lt",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m7",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m70",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m80",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "me",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mi0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n7",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "na",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nd",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nd0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ne",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nk",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o10",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ob",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oc0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "og0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ox",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p50",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pe",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pf",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pi0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pq",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ql0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r40",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r7",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r9",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rb",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rb0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rc0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ro",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rt",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ss",
+  "class_count": 3,
+  "semantic_package": "com.jd.security.jdguard.stat",
+  "restored_java": 3,
+  "status": "restored"
+ },
+ {
+  "obf_package": "t5",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t80",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t9",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ta0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tg0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "th0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tk",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ts",
+  "class_count": 3,
+  "semantic_package": "com.jd.security.jdguard.device",
+  "restored_java": 3,
+  "status": "restored"
+ },
+ {
+  "obf_package": "tw",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tz",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u1",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uc0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uh",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uj",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uv",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v20",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v30",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v40",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vd0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ve",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vj0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vw",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w10",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w4",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w5",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w50",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w70",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wa0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "we",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wn",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wo",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wp",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wt",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ww",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wx",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x20",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x30",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xi0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xo",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xp",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xq",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xx",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y20",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y60",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y7",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ya0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yc0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yj",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yp",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ys",
+  "class_count": 3,
+  "semantic_package": "com.jd.security.jdguard.scanner",
+  "restored_java": 5,
+  "status": "restored"
+ },
+ {
+  "obf_package": "z50",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z7",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "za0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zi0",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zm",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zw",
+  "class_count": 3,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a4",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ae",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ai0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "aq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "au",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "az",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ba",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bo0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bw",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c1",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c6",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c8",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cb0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cc0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ce",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cf0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ch",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cj",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cm",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cu",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cy",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d5",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d6",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d7",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d8",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "db",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dd0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ea",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ed",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "el0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "em0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ev",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ey",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f20",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f40",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f5",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f8",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fh0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fl",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fo0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fp",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fs",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fw",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fx",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fy",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g40",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gd0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gk",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gs",
+  "class_count": 2,
+  "semantic_package": "com.jd.security.jdguard.sdk",
+  "restored_java": 4,
+  "status": "restored"
+ },
+ {
+  "obf_package": "gv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h00",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h50",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h8",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hg",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hl",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hu",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hx",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i2",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i20",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ie",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ik",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "iq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "iv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j2",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j4",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j9",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jb0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jh0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ji",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jj",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jn0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jr",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jt",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k30",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k70",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k80",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kf",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kk0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ko",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l00",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l20",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l90",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "la",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "le0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lh",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lh0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "li0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lo",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lo0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lr",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m1",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mf",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mh",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n40",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nb0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "net",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "np",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nx",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ny",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o50",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o6",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o70",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "od",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "of",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oj",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "os",
+  "class_count": 2,
+  "semantic_package": "com.jd.security.jdguard.engine",
+  "restored_java": 4,
+  "status": "restored"
+ },
+ {
+  "obf_package": "ov",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p10",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p90",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pk0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pl0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pu",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pv",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qa",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qb",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qc0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qe",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qe0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qf",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qi0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qj",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ql",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qm",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r10",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r5",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r60",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "re0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rg0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rr",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s10",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s4",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s60",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sm0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sp",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sr",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sy",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t30",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t90",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tl0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tn0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "to",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tx",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u30",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u90",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ud0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uf0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ui",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uk",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ul0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "un",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ux",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v00",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v50",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v80",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vb0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vc0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ve0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vf",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vi",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vi0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vl0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vz",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w7",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wa",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wl0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wm",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wm0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ws",
+  "class_count": 2,
+  "semantic_package": "com.jd.security.jdguard.http",
+  "restored_java": 2,
+  "status": "restored"
+ },
+ {
+  "obf_package": "x40",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x50",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xb",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xc0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xe",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xe0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xf0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xj0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xk",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xl",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xw",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y10",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y2",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y70",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yc",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yg",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yi",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yi0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ym0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yn",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yx",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z0",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z3",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z60",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z8",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zd",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zj",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zl",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zq",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zt",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zy",
+  "class_count": 2,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "a90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "aa",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "aa0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ab",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ac",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ad",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ad0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ae0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "af",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "af0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ah",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ai",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "aj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ao",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ap",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "av",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "b90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ba0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bc0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "be",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "be0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bf",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "bz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "c70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ca",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cf",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ci0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cl",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "co0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cq",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "cz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d10",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d3",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "d90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "da",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "df",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "df0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "di0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dm",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dn",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "do0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "du",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "dz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e4",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "e90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ec",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ed0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "eh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ei",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ej0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ek0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "em",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "en0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ep",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "es",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "et",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ew",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ez",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "f90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fa",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fd",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fe",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fe0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ff",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fi0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fm",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fo",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fq",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "fz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g10",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "g90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gc0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ge",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ge0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "go0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "gw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h10",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h3",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "h7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ha0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hc0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hd",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "he0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hi0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hq",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "hz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i4",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "i90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ia",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ib",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ib0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ic",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "id",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "if0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ig",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ig0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ih",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ii",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ii0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "il",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "in0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "io0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ip",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "iw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ix",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "iz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "j90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ja",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jc0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "je",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ji0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jn",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jo",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jo0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jx",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "jz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "k90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ka",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ka0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kc0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "km0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kq",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "kr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l10",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "l80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ld",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ld0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ll",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ll0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ln",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ln0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "lx",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "m90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ma0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "md",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "me0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mq",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "mz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "n90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "na0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ne0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ng",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nl",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "no",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "nz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o4",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "o80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oa",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oa0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oe",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "of0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "og",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ok0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "om0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "on",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oo0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ot",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ou",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "oz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p7",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "p80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pa0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pd",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pe0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ph",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pn",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "po",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pt",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "py",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "pz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q3",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q4",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "q90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qo",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qt",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "qz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r50",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "r90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ra0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "re",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rf",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ri",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ri0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "rv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ry",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "s90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "se",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "si",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "si0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sl",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "sw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "t60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "td",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "td0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "te",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "te0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ti0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tm",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "to0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "tr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ty",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u4",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u60",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u8",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "u80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ub",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ud",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ue0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uf",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ug",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uk0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "um0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "uo",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ur",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v3",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "v90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "va0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vl",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vr",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vs",
+  "class_count": 1,
+  "semantic_package": "com.jd.security.jdguard.net",
+  "restored_java": 2,
+  "status": "restored"
+ },
+ {
+  "obf_package": "vu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "vy",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "w6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wb",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wf0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wh0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wi0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wy",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "wz",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x00",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x1",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "x90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xa0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xd",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xf",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xj",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xm",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xn",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "xy",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y80",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "y90",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yb0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yd",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ye",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yg0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yk",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yn0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yo",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yv",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yw",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "yy",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z10",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z2",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z20",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z30",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z40",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z5",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z6",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z70",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "z9",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zc",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zd0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "ze",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zg",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zh",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zi",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zj0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zl0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zm0",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zn",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zp",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ },
+ {
+  "obf_package": "zu",
+  "class_count": 1,
+  "semantic_package": "",
+  "restored_java": 0,
+  "status": "unrestored"
+ }
+]

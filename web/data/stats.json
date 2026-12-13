@@ -1,0 +1,32 @@
+{
+ "repo": {
+  "name": "jd-reverse",
+  "url": "https://github.com/luutqf/jd-reverse",
+  "branch": "main",
+  "last_commit": {
+   "hash": "a30f053",
+   "message": "工程: 第 7 期 R1——JDG 混淆包名语义化还原（22 包 → com.jd.security.jdguard.*）+ 全量包清单",
+   "date": "2026-12-13 10:07:00 +0800"
+  }
+ },
+ "generated_by": "jd-reverse-client/export_data.py",
+ "obf_packages": 1483,
+ "obf_classes": 36855,
+ "restored_packages": 22,
+ "unrestored_packages": 1461,
+ "restored_ratio": 1.48,
+ "restored_java": 135,
+ "readable_java": 1362,
+ "index_rows": 781,
+ "docs_batches": 482,
+ "rounds": 558,
+ "native_sections": 90,
+ "coverage": {
+  "readable/ Java 文件": "1362",
+  "其中语义化命名类（非混淆短名）": "1361",
+  "readable/ 文档（md）": "70",
+  "readable/INDEX.md 条目": "781",
+  "docs/READABILITY.md 批次": "482",
+  "reports/ROUNDS.md 轮次": "558"
+ }
+}

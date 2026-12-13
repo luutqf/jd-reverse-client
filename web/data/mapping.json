@@ -1,0 +1,200 @@
+[
+ {
+  "obf": "at",
+  "semantic": "com.jd.security.jdguard.fingerprint",
+  "semantic_path": "com/jd/security/jdguard/fingerprint",
+  "desc": "设备指纹采集（101 入参[1] 设备指纹生成）",
+  "class_count": 4,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/fingerprint"
+ },
+ {
+  "obf": "bt",
+  "semantic": "com.jd.security.jdguard.log",
+  "semantic_path": "com/jd/security/jdguard/log",
+  "desc": "日志器/编解码/进程工具",
+  "class_count": 6,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/log"
+ },
+ {
+  "obf": "gs",
+  "semantic": "com.jd.security.jdguard.sdk",
+  "semantic_path": "com/jd/security/jdguard/sdk",
+  "desc": "JDG SDK 初始化与全局设置",
+  "class_count": 2,
+  "restored_java": 4,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/sdk"
+ },
+ {
+  "obf": "hs",
+  "semantic": "com.jd.security.jdguard.sign",
+  "semantic_path": "com/jd/security/jdguard/sign",
+  "desc": "签名管线与签名请求基类",
+  "class_count": 3,
+  "restored_java": 2,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/sign"
+ },
+ {
+  "obf": "is",
+  "semantic": "com.jd.security.jdguard.scheduler",
+  "semantic_path": "com/jd/security/jdguard/scheduler",
+  "desc": "动态配置调度任务",
+  "class_count": 3,
+  "restored_java": 6,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/scheduler"
+ },
+ {
+  "obf": "js",
+  "semantic": "com.jd.security.jdguard.config",
+  "semantic_path": "com/jd/security/jdguard/config",
+  "desc": "配置模型/请求/事件配置",
+  "class_count": 7,
+  "restored_java": 12,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/config"
+ },
+ {
+  "obf": "ks",
+  "semantic": "com.jd.security.jdguard.module",
+  "semantic_path": "com/jd/security/jdguard/module",
+  "desc": "配置模块/UUID/升级模块",
+  "class_count": 4,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/module"
+ },
+ {
+  "obf": "ls",
+  "semantic": "com.jd.security.jdguard.handler",
+  "semantic_path": "com/jd/security/jdguard/handler",
+  "desc": "版本/策略/事件处理器",
+  "class_count": 7,
+  "restored_java": 7,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/handler"
+ },
+ {
+  "obf": "ms",
+  "semantic": "com.jd.security.jdguard.store",
+  "semantic_path": "com/jd/security/jdguard/store",
+  "desc": "配置存储与事件处理",
+  "class_count": 5,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/store"
+ },
+ {
+  "obf": "ns",
+  "semantic": "com.jd.security.jdguard.dynamic",
+  "semantic_path": "com/jd/security/jdguard/dynamic",
+  "desc": "动态脚本下载/FPS VM 校验/上报",
+  "class_count": 4,
+  "restored_java": 8,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/dynamic"
+ },
+ {
+  "obf": "os",
+  "semantic": "com.jd.security.jdguard.engine",
+  "semantic_path": "com/jd/security/jdguard/engine",
+  "desc": "JDG 引擎/管理器/签名器",
+  "class_count": 2,
+  "restored_java": 4,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/engine"
+ },
+ {
+  "obf": "ps",
+  "semantic": "com.jd.security.jdguard.provider",
+  "semantic_path": "com/jd/security/jdguard/provider",
+  "desc": "值提供者/周期任务/存储偏好",
+  "class_count": 7,
+  "restored_java": 7,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/provider"
+ },
+ {
+  "obf": "qs",
+  "semantic": "com.jd.security.jdguard.body",
+  "semantic_path": "com/jd/security/jdguard/body",
+  "desc": "请求体/设备信息桥/接口契约",
+  "class_count": 13,
+  "restored_java": 3,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/body"
+ },
+ {
+  "obf": "rs",
+  "semantic": "com.jd.security.jdguard.uuid",
+  "semantic_path": "com/jd/security/jdguard/uuid",
+  "desc": "UUID 提供者（native/file/jid）",
+  "class_count": 5,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/uuid"
+ },
+ {
+  "obf": "ss",
+  "semantic": "com.jd.security.jdguard.stat",
+  "semantic_path": "com/jd/security/jdguard/stat",
+  "desc": "EVA 事件统计与回调上报",
+  "class_count": 3,
+  "restored_java": 3,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/stat"
+ },
+ {
+  "obf": "ts",
+  "semantic": "com.jd.security.jdguard.device",
+  "semantic_path": "com/jd/security/jdguard/device",
+  "desc": "设备信息/Umid/DLB 管理",
+  "class_count": 3,
+  "restored_java": 3,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/device"
+ },
+ {
+  "obf": "us",
+  "semantic": "com.jd.security.jdguard.scene",
+  "semantic_path": "com/jd/security/jdguard/scene",
+  "desc": "场景配置（ENV/STATIC/扫描器）",
+  "class_count": 5,
+  "restored_java": 9,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/scene"
+ },
+ {
+  "obf": "vs",
+  "semantic": "com.jd.security.jdguard.net",
+  "semantic_path": "com/jd/security/jdguard/net",
+  "desc": "网络客户端（EVA/Netty 上报）",
+  "class_count": 1,
+  "restored_java": 2,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/net"
+ },
+ {
+  "obf": "ws",
+  "semantic": "com.jd.security.jdguard.http",
+  "semantic_path": "com/jd/security/jdguard/http",
+  "desc": "HTTP 客户端工具",
+  "class_count": 2,
+  "restored_java": 2,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/http"
+ },
+ {
+  "obf": "xs",
+  "semantic": "com.jd.security.jdguard.request",
+  "semantic_path": "com/jd/security/jdguard/request",
+  "desc": "请求模型（上报/升级/告警/UMT）",
+  "class_count": 13,
+  "restored_java": 17,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/request"
+ },
+ {
+  "obf": "ys",
+  "semantic": "com.jd.security.jdguard.scanner",
+  "semantic_path": "com/jd/security/jdguard/scanner",
+  "desc": "设备扫描器与参数",
+  "class_count": 3,
+  "restored_java": 5,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/scanner"
+ },
+ {
+  "obf": "zs",
+  "semantic": "com.jd.security.jdguard.env",
+  "semantic_path": "com/jd/security/jdguard/env",
+  "desc": "环境扫描（传感器/截图/指纹/SKMS 等）",
+  "class_count": 36,
+  "restored_java": 16,
+  "github_url": "https://github.com/luutqf/jd-reverse/tree/main/readable/com/jd/security/jdguard/env"
+ }
+]

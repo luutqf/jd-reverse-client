@@ -1,0 +1,638 @@
+[
+ {
+  "group": "docs",
+  "path": "docs/ANDROID_PROJECT_PLAN.md",
+  "title": "合格 Android 项目改造计划（256 轮路线）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/ANDROID_PROJECT_PLAN.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/DOCS_INDEX.md",
+  "title": "文档索引（DOCS INDEX）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/DOCS_INDEX.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/NAMING_CONVENTION.md",
+  "title": "命名规范与自动化治理（NAMING CONVENTION）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/NAMING_CONVENTION.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/QUALITY_GATES.md",
+  "title": "质量门禁与工具链（QUALITY GATES）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/QUALITY_GATES.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/READABILITY.md",
+  "title": "代码可读化与变量名重现计划",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/READABILITY.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/RELEASE_NOTES.md",
+  "title": "Release 说明（v16.2.0-rebuild）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/RELEASE_NOTES.md"
+ },
+ {
+  "group": "docs",
+  "path": "docs/ROUND1_REPORT.md",
+  "title": "京东 App 16.2.0 逆向分析",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/docs/ROUND1_REPORT.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/ALIAS_MAP.md",
+  "title": "字母原类副本 ↔ 语义类总映射（ALIAS MAP）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/ALIAS_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/COMPAT_LAYERS.md",
+  "title": "原方法名兼容层汇总（第 3 期）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/COMPAT_LAYERS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/INDEX.md",
+  "title": "可读化代码索引（Readable Code Index）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/INDEX.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/PACKAGE_MAP.md",
+  "title": "包名还原映射（PACKAGE MAP）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/PACKAGE_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/README.md",
+  "title": "可读化代码（Readable Code）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/README.md",
+  "title": "com.jd.security 可读化副本",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/ccc/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/ccc/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/body/INTERFACES.md",
+  "title": "JDG 接口契约（qs 包，13 个接口）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/body/INTERFACES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/config/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/config/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/env/ENV_DIMENSIONS.md",
+  "title": "JDG EVA 环境扫描 24 维度字段明细（zs.a0）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/env/ENV_DIMENSIONS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/env/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/env/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/request/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/request/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdguard/store/INTERFACES.md",
+  "title": "ms 包接口契约（5 个接口）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdguard/store/INTERFACES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/security/jdmp/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/security/jdmp/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/README.md",
+  "title": "com.jd.stat 可读化副本（JD Stat SDK 风控层）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/APP_INFO_MAP.md",
+  "title": "common.d ↔ AppInfoUtils / AppBaseUtil 覆盖分工",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/APP_INFO_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/D_METHOD_MAP.md",
+  "title": "common.d（AppInfoUtils）方法对照表",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/D_METHOD_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/METHOD_MAP.md",
+  "title": "common 包大文件方法映射对照（原混淆方法 → 语义方法）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/METHOD_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/SYNTHETIC_CLASSES.md",
+  "title": "common 包合成类清单（30 个）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/SYNTHETIC_CLASSES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/T_METHOD_MAP.md",
+  "title": "common.t（DeviceEnvironmentInfo）方法对照表",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/T_METHOD_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/W_METHOD_MAP.md",
+  "title": "common.w（ScreenShotListenManager）方法对照表",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/W_METHOD_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/feature/alter/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/feature/alter/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/process/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/process/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/relinker/elf/ELF_PARSER.md",
+  "title": "ELF 解析器（relinker.elf 包，13 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/relinker/elf/ELF_PARSER.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/relinker/elf/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/relinker/elf/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/utils/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/utils/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/common/utils/UTILS_MAP.md",
+  "title": "JD Stat utils 包类映射（字母原类 → 语义类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/common/utils/UTILS_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/network/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/network/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/CONFIG_FLAGS.md",
+  "title": "JD Stat 配置项全表（security.f / JdStatConfigFacade）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/CONFIG_FLAGS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/CONFIG_KEYS.md",
+  "title": "JD Stat 配置键表（security.f / JdStatConfigFacade）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/CONFIG_KEYS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/FIELD_SEMANTICS.md",
+  "title": "JD Stat 特征字段语义表（244 字段）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/FIELD_SEMANTICS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/LAMBDA_CLASSES.md",
+  "title": "JMA 特征 lambda 提供者类清单",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/LAMBDA_CLASSES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/LAMBDA_IMPL.md",
+  "title": "feature 包 lambda 提供者实现细节（97 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/LAMBDA_IMPL.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/LAMBDA_SEMANTIC_MAP.md",
+  "title": "feature lambda 语义映射（97 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/LAMBDA_SEMANTIC_MAP.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/LAMBDA_TARGETS.md",
+  "title": "feature.e lambda 类目标方法表（160 项）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/LAMBDA_TARGETS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/PROVIDERS.md",
+  "title": "feature.e 简单 Provider 类（93 项）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/PROVIDERS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/README.md",
+  "title": "jma.feature 特征采集包（可读化说明）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/REGISTERED_FIELDS.md",
+  "title": "feature.e 字段注册表（完整 253 项）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/REGISTERED_FIELDS.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/feature/hookdetect/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/feature/hookdetect/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/jma/send/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/jma/send/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jd/stat/security/v8/README.md",
+  "title": "v8 包（J2V8 引擎封装）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jd/stat/security/v8/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/deeplinkhelper/DEEPLINK_ROUTES.md",
+  "title": "DeepLink 路由总表（deeplinkhelper 包）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/deeplinkhelper/DEEPLINK_ROUTES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/deeplinkhelper/README.md",
+  "title": "DeepLink 路由包可读化副本（128 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/deeplinkhelper/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/deeplinkhelper/imhelper/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/deeplinkhelper/imhelper/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/deeplinkhelper/imhelper/session/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/deeplinkhelper/imhelper/session/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/guard/README.md",
+  "title": "JDG 接入层可读化副本（com.jingdong.common.guard，3 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/guard/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/login/LOGIN_CONFIG_SWITCHES.md",
+  "title": "登录配置开关全表（CCFLoginUtil，45 项）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/login/LOGIN_CONFIG_SWITCHES.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/login/MOBILE_LOGIN_GUIDE.md",
+  "title": "一键登录（运营商取号）指南（MobileLoginUtil，699 行）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/login/MOBILE_LOGIN_GUIDE.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/login/README.md",
+  "title": "登录/账号包可读化副本",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/login/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/network/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/network/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/utils/README.md",
+  "title": "通用工具包可读化副本（342 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/utils/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/utils/inter/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/utils/inter/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/utils/pay/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/utils/pay/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/common/utils/personal/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/common/utils/personal/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/README.md",
+  "title": "京东 SDK 核心可读化副本（com.jingdong.jdsdk，234 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/constant/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/constant/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/mta/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/mta/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/network/README.md",
+  "title": "京东网络栈可读化副本",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/network/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/network/dependency/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/network/dependency/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/network/toolbox/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/network/toolbox/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/network/utils/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/network/utils/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/jdsdk/utils/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/jdsdk/utils/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/README.md",
+  "title": "WebView 包可读化副本（com.jingdong.web，127 类）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/sdk/b/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/sdk/b/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/sdk/e/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/sdk/e/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/sdk/g/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/sdk/g/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/sdk/internal/interfaces/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/sdk/internal/interfaces/README.md"
+ },
+ {
+  "group": "readable",
+  "path": "readable/com/jingdong/web/sdk/webkit/README.md",
+  "title": "README.md",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/readable/com/jingdong/web/sdk/webkit/README.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/ANDROID_PROJECT_VERIFICATION.md",
+  "title": "合格 Android 项目终验报告（第 5 期，Round 349）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/ANDROID_PROJECT_VERIFICATION.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/ARCHITECTURE.md",
+  "title": "京东 App 逆向架构总览（JDG / JD Stat / 登录）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/ARCHITECTURE.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/AUDIT.md",
+  "title": "readable/ 一致性审计报告",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/AUDIT.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/AURA_BUNDLE_VERIFY_ERROR.md",
+  "title": "Aura 动态 bundle VerifyError 调查（jdlivelistlib）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/AURA_BUNDLE_VERIFY_ERROR.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/B5_B6_FINAL_REPORT.md",
+  "title": "jdgs b5/b6 最终逆向报告（FPS VM 阶段）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/B5_B6_FINAL_REPORT.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/B5_B6_RE.md",
+  "title": "jdgs b5/b6 逆向专题（RE 路线图）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/B5_B6_RE.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/COVERAGE.md",
+  "title": "JD App 逆向语义化覆盖报告（Round 555 自动更新）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/COVERAGE.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/COVERAGE_ACCOUNTING.md",
+  "title": "可读文件账目核对（COVERAGE ACCOUNTING）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/COVERAGE_ACCOUNTING.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/DEOBF_REBUILD_V2.md",
+  "title": "deobf APK 重建 v2（修复 VerifyError）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/DEOBF_REBUILD_V2.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/FARM_LIVE_JDGS.md",
+  "title": "Android Farm 实例实时 jdgs 验证报告（2026-12-12）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/FARM_LIVE_JDGS.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/FINAL_INTEGRITY.md",
+  "title": "京东 App 逆向还原 — 最终完整性报告",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/FINAL_INTEGRITY.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/FOURTH_PHASE_SUMMARY.md",
+  "title": "第 4 期进展总结（Round 288–319）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/FOURTH_PHASE_SUMMARY.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/FOURTH_PHASE_VERIFICATION.md",
+  "title": "第 4 期终验报告（Round 321，最终版）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/FOURTH_PHASE_VERIFICATION.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/JDG_STRINGS.md",
+  "title": "libjdg.so 运行时明文字符串表（内存 dump）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/JDG_STRINGS.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/JNI_TABLES.md",
+  "title": "静态 JNINativeMethod 表总表",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/JNI_TABLES.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/MANUAL_RENAME_PLAN.md",
+  "title": "manual 短名类命名方案（MANUAL RENAME PLAN）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/MANUAL_RENAME_PLAN.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/MODULE_INVENTORY.md",
+  "title": "模块清单（MODULE INVENTORY）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/MODULE_INVENTORY.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/NAMING_AUDIT.md",
+  "title": "命名合规审计（NAMING AUDIT）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/NAMING_AUDIT.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/PACKAGES.md",
+  "title": "全量包清单（PACKAGES）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/PACKAGES.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/QUALITY_REPORT.md",
+  "title": "可读化质量分层报告",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/QUALITY_REPORT.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/RENAME_PLAN.md",
+  "title": "短名文件整改计划（RENAME PLAN）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/RENAME_PLAN.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/RESTORATION_STATUS.md",
+  "title": "jd-reverse 还原完成度盘点（R42）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/RESTORATION_STATUS.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/REVERSE_GUIDE.md",
+  "title": "逆向复现指南（工具链 + 校验流程）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/REVERSE_GUIDE.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/RISK_MASK_AB_TEST.md",
+  "title": "风控屏蔽有效性 A/B 实测（2026-12-12）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/RISK_MASK_AB_TEST.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/ROUNDS.md",
+  "title": "进度日志",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/ROUNDS.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/THIRD_PHASE_SUMMARY.md",
+  "title": "第 3 期语义化进展总结（Round 229–259，第 31/64 轮）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/THIRD_PHASE_SUMMARY.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/THIRD_PHASE_VERIFICATION.md",
+  "title": "第 3 期终验报告（Round 287·最终版）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/THIRD_PHASE_VERIFICATION.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/deobf_candidates.md",
+  "title": "去混淆候选清单（第一版）",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/deobf_candidates.md"
+ },
+ {
+  "group": "reports",
+  "path": "reports/native_classification.md",
+  "title": "Native 库分类",
+  "url": "https://github.com/luutqf/jd-reverse/blob/main/reports/native_classification.md"
+ }
+]
