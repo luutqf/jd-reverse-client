@@ -24,11 +24,11 @@ python3 export_data.py --repo ../jd-reverse
 python3 serve.py            # http://127.0.0.1:8877
 ```
 
-也可以直接打开 `web/index.html`（需通过 HTTP 访问以加载 JSON，可用 `serve.py`）。
+也可以直接打开 `docs/index.html`（需通过 HTTP 访问以加载 JSON，可用 `serve.py`）。
 
 ## 数据来源与刷新
 
-`export_data.py` 读取 jd-reverse 仓库以下文件并生成 `web/data/*.json`：
+`export_data.py` 读取 jd-reverse 仓库以下文件并生成 `docs/data/*.json`：
 
 | 数据 | 来源 | 用途 |
 |---|---|---|
@@ -44,10 +44,10 @@ python3 serve.py            # http://127.0.0.1:8877
 
 ```
 jd-reverse-client/
-├── export_data.py      # 导出 jd-reverse 数据 → web/data/*.json
+├── export_data.py      # 导出 jd-reverse 数据 → docs/data/*.json
 ├── manage.py           # CLI 管理（进度/搜索/包状态）
 ├── serve.py            # 本地静态服务
-├── web/
+├── docs/
 │   ├── index.html      # 单页客户端
 │   ├── app.js          # 视图渲染与数据加载
 │   ├── style.css       # 深色主题样式
@@ -57,8 +57,8 @@ jd-reverse-client/
 
 ## 部署
 
-`web/` 为纯静态站点，可直接部署到 GitHub Pages（把 `web/` 作为发布目录）。
-`web/data/*.json` 已随仓库提交，无需后端即可浏览；数据更新后重新导出并提交即可。
+`docs/` 为纯静态站点，可直接部署到 GitHub Pages（把 `docs/` 作为发布目录）。
+`docs/data/*.json` 已随仓库提交，无需后端即可浏览；数据更新后重新导出并提交即可。
 
 ## 与 jd-reverse 的关系
 

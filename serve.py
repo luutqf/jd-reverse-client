@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""本地静态服务：托管 web/（含导出的 data/*.json）。
+"""本地静态服务：托管 docs/（含导出的 data/*.json）。
 
 用法：python3 serve.py [--port 8877] [--host 127.0.0.1]
 """
@@ -10,7 +10,7 @@ import os
 import socketserver
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-WEB = os.path.join(ROOT, 'web')
+WEB = os.path.join(ROOT, 'docs')
 
 
 def main():

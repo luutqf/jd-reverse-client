@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""从 jd-reverse 仓库导出客户端所需数据（web/data/*.json）。
+"""从 jd-reverse 仓库导出客户端所需数据（docs/data/*.json）。
 
 用法：
-    python3 export_data.py --repo ../jd-reverse [--out web/data]
+    python3 export_data.py --repo ../jd-reverse [--out docs/data]
 
 数据：
     stats.json     仪表盘统计
@@ -133,7 +133,7 @@ def collect_docs(repo):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--repo', default=os.path.join(os.path.dirname(ROOT), 'jd-reverse'))
-    ap.add_argument('--out', default=os.path.join(ROOT, 'web', 'data'))
+    ap.add_argument('--out', default=os.path.join(ROOT, 'docs', 'data'))
     args = ap.parse_args()
     repo = os.path.abspath(args.repo)
     if not os.path.isdir(os.path.join(repo, 'readable')):

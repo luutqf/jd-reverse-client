@@ -13,7 +13,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(ROOT, 'web', 'data')
+DATA = os.path.join(ROOT, 'docs', 'data')
 
 
 def load(name):
