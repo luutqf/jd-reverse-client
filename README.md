@@ -5,6 +5,9 @@
 配合 [`jd-reverse`](https://github.com/luutqf/jd-reverse) 仓库使用：把还原进度、包名映射、
 语义化索引、文档与覆盖数据导出为 JSON，并在浏览器中提供仪表盘 / 包清单 / 映射 / 索引 / 文档视图。
 
+- **在线版（GitHub Pages）**：https://luutqf.github.io/jd-reverse-client/
+- **仓库**：https://github.com/luutqf/jd-reverse-client
+
 ## 功能
 
 - **仪表盘**：混淆包总数、类总数、已还原包、readable Java 数、INDEX 条目、批次/轮次统计、还原进度条；
