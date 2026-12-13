@@ -1,0 +1,32 @@
+{
+  "namespace": "com.jd.security.jdguard",
+  "description": "JDG（jdguard）SDK 混淆包名 → 语义包名映射。原包名为混淆器生成的 1–2 字母短包名，readable/ 中以语义包名组织。",
+  "packages": {
+    "at": {"target": "com/jd/security/jdguard/fingerprint", "desc": "设备指纹采集（101 入参[1] 设备指纹生成）"},
+    "bt": {"target": "com/jd/security/jdguard/log", "desc": "日志器/编解码/进程工具"},
+    "gs": {"target": "com/jd/security/jdguard/sdk", "desc": "JDG SDK 初始化与全局设置"},
+    "hs": {"target": "com/jd/security/jdguard/sign", "desc": "签名管线与签名请求基类"},
+    "is": {"target": "com/jd/security/jdguard/scheduler", "desc": "动态配置调度任务"},
+    "js": {"target": "com/jd/security/jdguard/config", "desc": "配置模型/请求/事件配置"},
+    "ks": {"target": "com/jd/security/jdguard/module", "desc": "配置模块/UUID/升级模块"},
+    "ls": {"target": "com/jd/security/jdguard/handler", "desc": "版本/策略/事件处理器"},
+    "ms": {"target": "com/jd/security/jdguard/store", "desc": "配置存储与事件处理"},
+    "ns": {"target": "com/jd/security/jdguard/dynamic", "desc": "动态脚本下载/FPS VM 校验/上报"},
+    "os": {"target": "com/jd/security/jdguard/engine", "desc": "JDG 引擎/管理器/签名器"},
+    "ps": {"target": "com/jd/security/jdguard/provider", "desc": "值提供者/周期任务/存储偏好"},
+    "qs": {"target": "com/jd/security/jdguard/body", "desc": "请求体/设备信息桥/接口契约"},
+    "rs": {"target": "com/jd/security/jdguard/uuid", "desc": "UUID 提供者（native/file/jid）"},
+    "ss": {"target": "com/jd/security/jdguard/stat", "desc": "EVA 事件统计与回调上报"},
+    "ts": {"target": "com/jd/security/jdguard/device", "desc": "设备信息/Umid/DLB 管理"},
+    "us": {"target": "com/jd/security/jdguard/scene", "desc": "场景配置（ENV/STATIC/扫描器）"},
+    "vs": {"target": "com/jd/security/jdguard/net", "desc": "网络客户端（EVA/Netty 上报）"},
+    "ws": {"target": "com/jd/security/jdguard/http", "desc": "HTTP 客户端工具"},
+    "xs": {"target": "com/jd/security/jdguard/request", "desc": "请求模型（上报/升级/告警/UMT）"},
+    "ys": {"target": "com/jd/security/jdguard/scanner", "desc": "设备扫描器与参数"},
+    "zs": {"target": "com/jd/security/jdguard/env", "desc": "环境扫描（传感器/截图/指纹/SKMS 等）"}
+  },
+  "notes": [
+    "未还原的混淆类引用（如 qs.i 接口集合）保留原混淆名，待后续按类还原时同步替换。",
+    "原混淆标识符信息保留在 readable/INDEX.md 的「原类」列与各文件头部注释中。"
+  ]
+}

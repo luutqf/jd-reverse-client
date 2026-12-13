@@ -1,0 +1,2500 @@
+[
+ {
+  "package": "com.jingdong.common.utils",
+  "path": "com/jingdong/common/utils",
+  "files": 222,
+  "names": [
+   "ABTestConfigUtil",
+   "ABTestUtils",
+   "ActivityClickReportUtils",
+   "ActivityUtils",
+   "AdapterHelper",
+   "AddrBannerMtaHelper",
+   "AddrCacheMtaHelper",
+   "AddrKeyboardMtaHelper",
+   "AddrSwitcher",
+   "AddressChangeEvent",
+   "AddressEncryptUtil",
+   "AddressEvent",
+   "AddressEventObserver",
+   "AddressGlobalCacheHelper",
+   "AddressNetUpdateUtil",
+   "AddressStorageUtil",
+   "AddressUtil",
+   "AdvertUtils",
+   "AnimUtils",
+   "AppPartnerUtil",
+   "ApplicationInfoUtils",
+   "ApplicationUpgradeHelper",
+   "AreaCodeSelectListenerBinder",
+   "AreaCodeSelectListenerParcel",
+   "AuraPreLoadBundleHelper",
+   "AutoSizeUtils",
+   "AvifImageUtils",
+   "BackForegroundWatcher",
+   "BaiduMapUtils",
+   "BaseGuardVerifyTool",
+   "BeanUtil",
+   "BezierEvaluator",
+   "BitmapUtils",
+   "BssidFetcher",
+   "CacheTimeUtil",
+   "CartDraUtil",
+   "CartHttpCacheUtil",
+   "CartHttpSetting",
+   "CartTaroSwitch",
+   "CashierGenPayIdDomainCollector",
+   "CheckAuraInstallUtils",
+   "CleanCacheUtils",
+   "ClipBoardCallback",
+   "ClipboardUtil",
+   "CmsHotSkuHelper",
+   "CommonBase",
+   "CommonBridge",
+   "CommonNightModeUtils",
+   "CommonUtil",
+   "CommonUtils",
+   "CompatOThemeUtils",
+   "ConfigValueManager",
+   "ConfigurationChangedManager",
+   "CooTouchImageView",
+   "CoreLibConfigHelper",
+   "CoreLibRecMobileConfig",
+   "CrashExtUploadUtil",
+   "DeepDarkChangeManager",
+   "DeepDarkObserver",
+   "DeepDarkObserverWrapper",
+   "DeepDarkUtils",
+   "DeepDarkWrapper",
+   "DeviceInfoHelper",
+   "DeviceInfoUtil",
+   "DexAsyncUtil",
+   "EdgeToEdgeUtil",
+   "EdgeToEdgeUtils",
+   "ExceptionSwitchUtils",
+   "ExifUtil",
+   "FastjsonNextPageLoader",
+   "FileUtils",
+   "FireEyeFinishCallback",
+   "FireEyeUtils",
+   "FirstCommentUtils",
+   "FlingOptimizeUtil",
+   "FloatLayerADUtil",
+   "FunctionAccessUtil",
+   "GestureBarUtils",
+   "GlassUtils",
+   "GlobalInitialization",
+   "HardGuardVerifyTools",
+   "HexUtils",
+   "HostConfiguration",
+   "ICommon",
+   "IDialogShow",
+   "IGrayUpdateLayerShow",
+   "ImageCompressUtils",
+   "ImageUtil",
+   "InstallBundles",
+   "InteractionServicesUtil",
+   "JDAddressSelectViewHelper",
+   "JDAdsPrivacyUtils",
+   "JDAreaCodeSelectUtil",
+   "JDAreaCodeSelectViewHelper",
+   "JDAvSdkUtil",
+   "JDBPopupWebViewPlugin",
+   "JDBottomDialogCallback",
+   "JDContactUtil",
+   "JDFontSize",
+   "JDGetWayQueueTools",
+   "JDImageUtils",
+   "JDJSONObjectWithDefaultUtils",
+   "JDMiaoShaUtil",
+   "JDPrivacyHelper",
+   "JDRTCBridgePlugin",
+   "JDReminderNewUtils",
+   "JDReminderUtils",
+   "JDRtcDownloadUtils",
+   "JDSecUtils",
+   "JDSettingUtils",
+   "JDShareFileUtils",
+   "JDSharedCommandUtils",
+   "JDUnionJsUtil",
+   "JDViewAttrUtils",
+   "JMAUtils",
+   "JdOnTouchListener",
+   "JdWebViewFunctionUtil",
+   "JshopNewFavoUtils",
+   "JsonParser",
+   "JumpMessageActivityUtil",
+   "LangUtils",
+   "LanguageChangeEventObserver",
+   "LbsAddrManager",
+   "LoginEventObserver",
+   "LoginReceiver",
+   "MSGWithDDUtil",
+   "MainFrameUtil",
+   "MessageCenterLandPageUtils",
+   "MessageCodeModifyControl",
+   "MessageCommonMonitor",
+   "MessageConsts",
+   "MessageDateCompareUtil",
+   "MessageId",
+   "MessageLibMtaUtils",
+   "MessagePerformReporter",
+   "MobileConfigSwitchUtils",
+   "MobileConfigWrapper",
+   "MultiTouchController",
+   "MyHandlerList",
+   "MySimpleAdapter",
+   "NetworkFuncIdUtils",
+   "NextPageLoader",
+   "NightModeUtil",
+   "NoImageUtils",
+   "NpsTimeUtil",
+   "OrderHttpSetting",
+   "OrderQueueHttpSetting",
+   "PageRecoverController",
+   "ParseUtil",
+   "PersonalChangeSkinUtils",
+   "PersonalCommonSPUtil",
+   "PersonalCommonStorage",
+   "PersonalCrashReportHelper",
+   "PersonalDesCommonUtils",
+   "PersonalEmployFlagManager",
+   "PersonalInfoManager",
+   "PersonalLoginUserHelper",
+   "PersonalNetDataManager",
+   "PersonalPreferenceUtil",
+   "PersonalSwitchManager",
+   "PersonalUtsManager",
+   "PhotoCompressUtils",
+   "PhotoSearchUtils",
+   "PhotoUtils",
+   "PickUpSiteUtil",
+   "ProcessUtil",
+   "ProductDetailAddCartAnimUtils",
+   "QQUtil",
+   "QrImageSizeHelper",
+   "ReadAssetsJsonUtil",
+   "ReadContactsUtil",
+   "RefreshParamsUtils",
+   "ReminderToolUtils",
+   "Rotate3dImageUtil",
+   "RtcSdkConfig",
+   "RxUtil",
+   "SampleGuardVerifyTools",
+   "ScreenShotUtils",
+   "ScreenshotUtil",
+   "SettlementUtil",
+   "ShareCallbackListenerBinder",
+   "ShareCallbackListenerParcel",
+   "ShareInfoUtils",
+   "ShareLocalUtil",
+   "ShareUtil",
+   "ShareValues",
+   "SimpleBeanAdapter",
+   "SimpleJsonAdapter",
+   "SimpleSubViewBinder",
+   "SoftGuardVerifyTools",
+   "StatisticsReportUtil",
+   "StringUtil",
+   "SubViewBinder",
+   "Switch",
+   "SwitchEntity",
+   "SwitchQueryFetcher",
+   "SwitchQueryFetcherUtil",
+   "TNUtils",
+   "TextViewMeasurer",
+   "TimerUntil",
+   "ToastUtil",
+   "TraceCustomUtil",
+   "UIHandler",
+   "UiVersionUtils",
+   "UnLottieUtils",
+   "UnNotifyHighLightContentClickListener",
+   "UnRefreshSoundPlay",
+   "UnSoundPlayer",
+   "UnThemeColorUtils",
+   "UnViewUiUtils",
+   "UpdateHelper",
+   "UpdateUtil",
+   "UseCacheHttpGroupUtil",
+   "UserUtil",
+   "ViewExtKt",
+   "VoiceUtil",
+   "WXEntryReqJump",
+   "WebViewHelper",
+   "WeixinUtil",
+   "X5InitUtil",
+   "XTimeUtils",
+   "YyhValueMap"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/"
+ },
+ {
+  "package": "com.jd.stat.security.jma.feature",
+  "path": "com/jd/stat/security/jma/feature",
+  "files": 111,
+  "names": [
+   "AbiProvider",
+   "AwelProvider",
+   "BUNDLEREFERProvider",
+   "BazsProvider",
+   "BuildInfoProvider",
+   "BwziProvider",
+   "CbmiProvider",
+   "CollectionFieldHandler",
+   "CollectionFieldManager",
+   "CpuFrequencyProvider",
+   "CpuTypeProvider",
+   "CurrentTimeProvider",
+   "DbumProvider",
+   "DebugProvider",
+   "DeviceDynamicFeatureGroup",
+   "DeviceFeatureGroup",
+   "DeviceNameProvider",
+   "DisplayProvider",
+   "DrmuuidProvider",
+   "DwphProvider",
+   "DxqiProvider",
+   "EdgeAiInvoker",
+   "EjmlProvider",
+   "EknmProvider",
+   "EmpoProvider",
+   "FbcqProvider",
+   "FcgnProvider",
+   "FeatureCollector",
+   "FeatureFieldRegistry",
+   "FeatureGroupAdapter",
+   "FeatureGroupAdapterDelegate",
+   "FeatureGroupBase",
+   "FeatureGroupO",
+   "FeatureManager",
+   "FeatureProvider",
+   "FeatureRegistry",
+   "FeftProvider",
+   "FetProvider",
+   "FfgvProvider",
+   "FhiwProvider",
+   "FileAbnormalProvider",
+   "FileFeatureUtils",
+   "FmdProvider",
+   "FrmdProvider",
+   "FuioProvider",
+   "FxymProvider",
+   "GgifProvider",
+   "GhjgProvider",
+   "GlnkProvider",
+   "GmolProvider",
+   "GmslProvider",
+   "HasSDcardProvider",
+   "HdfgProvider",
+   "HxxaProvider",
+   "IpAddressProvider",
+   "IsPipeExistProvider",
+   "IsQEmuDriverExistProvider",
+   "IsRootProvider",
+   "JjkProvider",
+   "JmsProvider",
+   "JqooProvider",
+   "JrppProvider",
+   "JsNativeInvoker",
+   "KttbProvider",
+   "KuucProvider",
+   "LmpqProvider",
+   "MaxCpuFrequencyProvider",
+   "McmtProvider",
+   "MinCpuFrequencyProvider",
+   "OaidProvider",
+   "OptProvider",
+   "OvwyProvider",
+   "PbhiProvider",
+   "PcilProvider",
+   "PemnProvider",
+   "PexProvider",
+   "PhysicalCpuProvider",
+   "PpacProvider",
+   "ProxyInfoProvider",
+   "QbhtProvider",
+   "QciuProvider",
+   "QdlvProvider",
+   "QipaProvider",
+   "QlqbProvider",
+   "QmrcProvider",
+   "QnsdProvider",
+   "QoteProvider",
+   "RADIOProvider",
+   "ReqInfoProvider",
+   "RmProvider",
+   "RmdvProvider",
+   "SbProvider",
+   "SdCidProvider",
+   "SensorsProvider",
+   "SerialProvider",
+   "SlanProvider",
+   "SlfProvider",
+   "SocketProvider",
+   "SspProvider",
+   "SusUnixSocketProvider",
+   "TeeFingerprintCollector",
+   "TeeResultCollector",
+   "TntProvider",
+   "UlanProvider",
+   "VappProvider",
+   "VlmdProvider",
+   "WefProvider",
+   "WifiMacProvider",
+   "XtbbProvider",
+   "dWrapper",
+   "dWrapper2"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/jma/feature/"
+ },
+ {
+  "package": "com.jingdong.common.deeplinkhelper",
+  "path": "com/jingdong/common/deeplinkhelper",
+  "files": 74,
+  "names": [
+   "DeepLink3DProductHelper",
+   "DeepLinkAISearchHelper",
+   "DeepLinkAISearchPushTopicHelper",
+   "DeepLinkAISearchShoppingListHelper",
+   "DeepLinkAISearchShoppingListNoticeHelper",
+   "DeepLinkAIShoppingHelper",
+   "DeepLinkAddressHelper",
+   "DeepLinkAlbumHelper",
+   "DeepLinkArMakeupHelper",
+   "DeepLinkArVrPublicInterfaceHelper",
+   "DeepLinkBabelHelper",
+   "DeepLinkBrowserHistoryHelper",
+   "DeepLinkBusinessAddressHelper",
+   "DeepLinkCartHelper",
+   "DeepLinkCashierHelper",
+   "DeepLinkChargeHelper",
+   "DeepLinkCommentHelper",
+   "DeepLinkCommonHelper",
+   "DeepLinkCommuneHelper",
+   "DeepLinkConstant",
+   "DeepLinkCouponCenterHelper",
+   "DeepLinkDcepSdkHelper",
+   "DeepLinkDiscoveryHelper",
+   "DeepLinkEnjoyBuyHelper",
+   "DeepLinkEvaluateCenterHelper",
+   "DeepLinkFavouritesHelper",
+   "DeepLinkFillOrderHelper",
+   "DeepLinkFitShoesHelper",
+   "DeepLinkFloatViewHelper",
+   "DeepLinkFollowHelper",
+   "DeepLinkHomeHelper",
+   "DeepLinkHomePageHelper",
+   "DeepLinkHourReachSearchHelper",
+   "DeepLinkJShopCustomHelper",
+   "DeepLinkJShopHomeHelper",
+   "DeepLinkLiveHelper",
+   "DeepLinkLocationAddressHelper",
+   "DeepLinkLoginHelper",
+   "DeepLinkMHelper",
+   "DeepLinkMemberCodeHelper",
+   "DeepLinkMessageCenterAIChattingHelper",
+   "DeepLinkMessagePush",
+   "DeepLinkMiaoShaHelper",
+   "DeepLinkMiniPdHelper",
+   "DeepLinkMultiAddressHelper",
+   "DeepLinkMyCouponHelper",
+   "DeepLinkMyStreetHelper",
+   "DeepLinkMyWalletHelper",
+   "DeepLinkNewProductHelper",
+   "DeepLinkOrderCenterHelper",
+   "DeepLinkPayCodeHelper",
+   "DeepLinkPersonalCommonHelper",
+   "DeepLinkPersonalHelper",
+   "DeepLinkPoiPageHelper",
+   "DeepLinkProductListHelper",
+   "DeepLinkRankHelper",
+   "DeepLinkRankingListHelper",
+   "DeepLinkRateHelper",
+   "DeepLinkScanHelper",
+   "DeepLinkSettingHelper",
+   "DeepLinkShareOrderHelper",
+   "DeepLinkSwitch",
+   "DeepLinkTTTMultiPageHelper",
+   "DeepLinkTogetherSearchHelper",
+   "DeepLinkUserManagerHelper",
+   "DeepLinkVideoAndImageHelper",
+   "DeepLinkVoiceHelper",
+   "DeepLinkWidgetHelper",
+   "DeeplinkJDPayGeneralFlowSdkHelper",
+   "DeeplinkJDpayQuickPassSdkHelper",
+   "DeeplinkJDpaySdkHelper",
+   "DeeplinkProductDetailHelper",
+   "OpenAppPersonalMultiTabJumpHandler",
+   "VideoPlayerDeepLinkHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/deeplinkhelper/"
+ },
+ {
+  "package": "com.jd.stat.common",
+  "path": "com/jd/stat/common",
+  "files": 52,
+  "names": [
+   "AbiInfoProvider",
+   "ActivityLifecycleCallbacksDelegate",
+   "AndroidIdFallbackReader",
+   "AppBaseUtil",
+   "AppInfoUtils",
+   "AppLifeObserver",
+   "BasicFileAttributesClassBridge",
+   "BatteryVoltageReader",
+   "CheatAppDetector",
+   "ClipboardMonitor",
+   "ConnectivityUtils",
+   "DebugDetect",
+   "DeviceEnvProbe",
+   "DeviceEnvironmentInfo",
+   "DeviceFingerprint",
+   "DeviceInfoChecker",
+   "DeviceInfoProvider",
+   "EncryptUtil",
+   "FeatureProviderDelegate",
+   "FeatureProviderDelegate2",
+   "FeatureProviderDelegate3",
+   "FeatureProviderDelegate4",
+   "FileCheckUtil",
+   "FirstBootChecker",
+   "HookDetectUtil",
+   "JdgThreadFactory",
+   "JmaValueException",
+   "KernelEnvChecker",
+   "LiveAppCollector",
+   "LocaleFeatureUtil",
+   "LocationProvider",
+   "NativeInfo",
+   "PackageInfoGetter",
+   "PermissionChecker",
+   "ProcessCollector",
+   "RootCommandRunner",
+   "ScreenCaptureCallbackBridge",
+   "ScreenCaptureCallbackTypeCheck",
+   "ScreenShotListenManager",
+   "ScreenshotFileObserver",
+   "SensorMotionMonitor",
+   "SequenceIdGenerator",
+   "SyntheticFeatureProviderS1",
+   "SyntheticLambdaZ0",
+   "SystemMonitorService",
+   "TriTouchUtil",
+   "UniqueIdManager",
+   "UniqueIdProvider",
+   "UniqueInfoDetectUtil",
+   "UptimeReader",
+   "WifiInfoCollector",
+   "XposedHookHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.toolbox",
+  "path": "com/jingdong/jdsdk/network/toolbox",
+  "files": 47,
+  "names": [
+   "AbstractJDRequestFactory",
+   "ActiveTestUtils",
+   "AirEarlyWarning",
+   "CacheResponseChecker",
+   "Cancelable",
+   "ColorTimeUtil",
+   "DnsServerResolver",
+   "ExceptionReportDelegate",
+   "ExceptionReporter",
+   "FileGuider",
+   "FileService",
+   "FileUploader",
+   "GatewaySignatureHelper",
+   "GlobalExecutorService",
+   "HttpConstant",
+   "HttpDownloader",
+   "HttpError",
+   "HttpGroup",
+   "HttpGroupAdapter",
+   "HttpGroupSetting",
+   "HttpGroupWithNPS",
+   "HttpRequest",
+   "HttpResponse",
+   "HttpResponseTool",
+   "HttpSetting",
+   "HttpSettingTool",
+   "JDAdRequestFactory",
+   "JDByteArrayRequestFactory",
+   "JDFileRequestFactory",
+   "JDImageRequestFactory",
+   "JDJsonArrayRequestFactory",
+   "JDJsonRequestFactory",
+   "JDResponseBaseListener",
+   "JDSSERequestFactory",
+   "JdGuardHeaderInjector",
+   "LocalIPAddressResolver",
+   "NetLogTracer",
+   "NetworkSyncExecutor",
+   "ParamBuilderForJDMall",
+   "ParamBuilderForJDMallV2",
+   "ParamBuilderForThirdApp",
+   "ProgressRequestBody",
+   "RequestBiz",
+   "RequestMerger",
+   "SimpleFileUploader",
+   "SpecialCodeHandler",
+   "StartColdColorRequestMap"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/toolbox/"
+ },
+ {
+  "package": "com.jingdong.common.login",
+  "path": "com/jingdong/common/login",
+  "files": 46,
+  "names": [
+   "AccessibilityHelper",
+   "BusinessRegistObserverManager",
+   "CCFLoginUtil",
+   "CheckAccessibilityService",
+   "ClearWebLoginInfoCallBack",
+   "CountryUtil",
+   "DeviceFinger",
+   "DeviceFingerUtil",
+   "DialogLoginUtil",
+   "FaceLoginHelper",
+   "GetAeecssCodeCallback",
+   "IBusinessRegist",
+   "ICancelLogin",
+   "IDialogLogin",
+   "ILogin",
+   "ILoginUser",
+   "IRegist",
+   "JDAuthLoginUtil",
+   "JDLoginRouter",
+   "JDMeTokenLoginCallback",
+   "JDMeTokenLoginUtil",
+   "LoginConfigration",
+   "LoginConstans",
+   "LoginConstants",
+   "LoginCrytoUtil",
+   "LoginEvent",
+   "LoginLanguageUtil",
+   "LoginLocationUtil",
+   "LoginObserverManager",
+   "LoginParamsManager",
+   "LoginReportUtil",
+   "LoginRouterParamObject",
+   "LoginRouterSetting",
+   "LoginUserBase",
+   "LoginUserHelper",
+   "LoginUserTemp",
+   "MobileLoginUtil",
+   "OnPreGetMobileResponseCallback",
+   "ReadySwitchLoginUtil",
+   "RegistObserverManager",
+   "SPUtil",
+   "SafetyManager",
+   "WebLoginInfoCallBack",
+   "WebLoginUtil",
+   "WebReqCookieUtil",
+   "WebReqLoginTokenUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/login/"
+ },
+ {
+  "package": "com.jingdong.common.deeplinkhelper.imhelper.session",
+  "path": "com/jingdong/common/deeplinkhelper/imhelper/session",
+  "files": 42,
+  "names": [
+   "ChatSessionLogRunnable",
+   "DDAiGroupManager",
+   "DDBaseMsg",
+   "DDBasePacket",
+   "DDBaseUpMessage",
+   "DDChatInfo",
+   "DDChatUserInfontity",
+   "DDCombineTemplate",
+   "DDCombineTemplateItem",
+   "DDGroupAtUserInfo",
+   "DDGroupChatInfo",
+   "DDGroupInfo",
+   "DDGroupMembers",
+   "DDGroupMsgShowBaseEntity",
+   "DDGroupSessionLogEntity",
+   "DDGroupSystemDownMsg",
+   "DDGroupTcpChatMessageBody",
+   "DDInventoryTemplateEntity",
+   "DDMessageType",
+   "DDMixCacheUtils",
+   "DDMixSessionLogEntity",
+   "DDRealUid",
+   "DDRedPacketData",
+   "DDReply",
+   "DDSessionLogUtils",
+   "DDSharedPreferencesUtil",
+   "DDTcpDownSmartSessionLog",
+   "DDTemplateType",
+   "DDUniformBizInfo",
+   "MixSessionLogRunnable",
+   "RedDotUtils",
+   "SessionComparator",
+   "SessionConvertUtils",
+   "SessionList",
+   "SessionLogRunnable",
+   "SessionUtils",
+   "SesslongCallBack",
+   "TcpChatMsgBody",
+   "TcpDownChatMsg",
+   "TcpDownChatMsgResult",
+   "TcpDownSendMsgReadAck",
+   "TcpUpChatMsg"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/deeplinkhelper/imhelper/session/"
+ },
+ {
+  "package": "com.jingdong.common.network",
+  "path": "com/jingdong/common/network",
+  "files": 31,
+  "names": [
+   "AbsDialogController",
+   "AbstractTask",
+   "BaseAction",
+   "BaseEntity",
+   "BaseParam",
+   "BizParamsManager",
+   "CDNRouteSelector",
+   "CfgExtParamUtils",
+   "CommandCallBack",
+   "CommandCallBackEx",
+   "ConnectivityChangeObserver",
+   "DefaultEffectHttpListener",
+   "DialogController",
+   "EffectHttpListener",
+   "ExceptionReporterImpl",
+   "ExtParamUtils",
+   "HttpErrorAlertController",
+   "HttpGroupUtils",
+   "HttpUiHelper",
+   "InternalActivityLifecycleCallbacks",
+   "InternalAppLifecycleListener",
+   "IpModel",
+   "JDGlobalHeadersMemCache",
+   "JDNetworkDependencyFactory",
+   "MobileConfigHelper",
+   "NetworkEventObservable",
+   "SignatureAlertController",
+   "StringUtil",
+   "TaroNativeSupportUtil",
+   "VIPRequestEventListenerFactory",
+   "WindowPopManager"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/network/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.utils",
+  "path": "com/jingdong/jdsdk/utils",
+  "files": 29,
+  "names": [
+   "DBHelperUtil",
+   "DPIUtil",
+   "FontsUtil",
+   "FormatUtils",
+   "HanziToPinyin",
+   "IconFontUtils",
+   "JDCityDataUtils",
+   "JDSharedPreferences",
+   "JSONArrayPoxy",
+   "JSONObjectProxy",
+   "JShopUtils",
+   "JdPinyinUtils",
+   "JdStringUtils",
+   "JsonEncryptUtil",
+   "MacAddressListener",
+   "Md5Encrypt",
+   "MyCountdownTimer",
+   "NetUtils",
+   "NetworkSharePreferenceUtil",
+   "PackageInfoUtil",
+   "PhoneStrUtils",
+   "RemoteImageUtil$Companion$setTextViewImage$callBack$1",
+   "RemoteImageUtil",
+   "ResolveException",
+   "SDKUtils",
+   "SerializableContainer",
+   "SharedPreferencesMigrator",
+   "SharedPreferencesUtil",
+   "URLParamMap"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/utils/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.webkit",
+  "path": "com/jingdong/web/sdk/webkit",
+  "files": 26,
+  "names": [
+   "ClientCertRequest",
+   "ConsoleMessage",
+   "CookieManager",
+   "CookieSyncManager",
+   "DownloadListener",
+   "GeolocationPermissions",
+   "HttpAuthHandler",
+   "JsPromptResult",
+   "JsResult",
+   "PermissionRequest",
+   "RenderProcessGoneDetail",
+   "SslErrorHandler",
+   "ValueCallback",
+   "WebBackForwardList",
+   "WebChromeClient",
+   "WebHistoryItem",
+   "WebResourceError",
+   "WebResourceRequest",
+   "WebResourceResponse",
+   "WebSettings",
+   "WebStorage",
+   "WebView",
+   "WebViewClient",
+   "WebViewDatabase",
+   "WebViewRenderProcess",
+   "WebViewRenderProcessClient"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/webkit/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.dependency",
+  "path": "com/jingdong/jdsdk/network/dependency",
+  "files": 25,
+  "names": [
+   "DefaultDependencyFactory",
+   "IAppProxy",
+   "IBusinessJsonCodeEventListener",
+   "ICronetProvider",
+   "ICustomUIComponent",
+   "IDictionaryProvider",
+   "IDownloadDomainsResolver",
+   "IExceptionReportHandler",
+   "IExternalDebugConfig",
+   "IGatewayRespHeaderListener",
+   "IGuardVerifyPlugin",
+   "IHardGuardVerifyPlugin",
+   "IHttpDnsController",
+   "IJDGuardPlugin",
+   "ILoginUserController",
+   "IModalViewController",
+   "INetLogTracer",
+   "INetworkController",
+   "INetworkEventDataReporter",
+   "IPHCEncryptionPlugin",
+   "IPerformanceReporter",
+   "IRuntimeConfig",
+   "IStatInfoConfig",
+   "ITrafficRecordListener",
+   "IWebCookieProvider"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/dependency/"
+ },
+ {
+  "package": "com.jd.stat.security",
+  "path": "com/jd/stat/security",
+  "files": 23,
+  "names": [
+   "AtMon",
+   "BridgeCall",
+   "BypassLaunchConfig",
+   "CcfConfigManager",
+   "CollectRule",
+   "DataHelper",
+   "DowngradeHelper",
+   "ErrorReportBridge",
+   "ICcManager",
+   "IJDReport",
+   "IJDRiskHandle",
+   "IJDRouter",
+   "InfoCollectConstants",
+   "InfoCollectHelper",
+   "JdStatConfigFacade",
+   "JdStatGlobalContext",
+   "PrivacyHelper",
+   "SdkRemoteConfig",
+   "SecurityInit",
+   "SecuritySoftKeyGetter",
+   "TrackBaseData",
+   "TrackConfigManager",
+   "WSKeyHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.g",
+  "path": "com/jingdong/web/sdk/g",
+  "files": 20,
+  "names": [
+   "ClientCertRequestDelegate",
+   "ConsoleMessageDelegate",
+   "FileChooserParamsDelegate",
+   "HttpAuthHandlerDelegate",
+   "JdWebViewClient",
+   "JsPromptResultDelegate",
+   "JsResultDelegate",
+   "PermissionRequestDelegate",
+   "RenderProcessGoneDetailDelegate",
+   "SslErrorHandlerDelegate",
+   "VisualStateCallbackDelegate",
+   "WebChromeClientDelegate",
+   "WebResourceErrorWrapper",
+   "WebResourceRequestWrapper",
+   "WebResourceResponseWrapper",
+   "WebResourceResponseWrapper2",
+   "WebViewDelegate",
+   "WebViewRenderProcessClientDelegate",
+   "WebViewRenderProcessDelegate",
+   "WebViewTransportRunnable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/g/"
+ },
+ {
+  "package": "com.jd.security.ccc",
+  "path": "com/jd/security/ccc",
+  "files": 19,
+  "names": [
+   "AppForegroundState",
+   "BackForegroundListenerDelegate",
+   "CcErrorCallback",
+   "CcInitTask",
+   "CcInterfaceHandler",
+   "CcInvokeCallback",
+   "CcManager",
+   "ConfigFlagChecker",
+   "DelayedTaskExecutor",
+   "IntegerToHexStringInvoker",
+   "JDReportInterfaceReportCustomDataInvoker",
+   "JdgBackfillReporter",
+   "JdgEventReporter",
+   "JdgInvokeHelper",
+   "LifecycleDispatcher",
+   "RunningAppsJsonParser",
+   "Sha1PrngGenerator",
+   "SysDataSender",
+   "VarSendSysDataInvoker"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/ccc/"
+ },
+ {
+  "package": "com.jd.stat.common.process",
+  "path": "com/jd/stat/common/process",
+  "files": 18,
+  "names": [
+   "Cgroup",
+   "ControlGroup",
+   "DevSocketLister",
+   "LiveAppModel",
+   "LiveProcessModel",
+   "MapsScanner",
+   "ProcFile",
+   "ProcessAppEnumerator",
+   "ProcessCgroup",
+   "ProcessMapsScanner",
+   "ProcessScanCallback",
+   "ProcessStat",
+   "ProcessStatm",
+   "ProcessStatus",
+   "RunningAppCollector",
+   "Stat",
+   "Statm",
+   "Status"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/process/"
+ },
+ {
+  "package": "com.jd.security.jdguard.request",
+  "path": "com/jd/security/jdguard/request",
+  "files": 17,
+  "names": [
+   "AlertRequest",
+   "ConfigOptions",
+   "ConfigRequest",
+   "JdgPayloadBuilder",
+   "NettyOptions",
+   "NettyRequest",
+   "ReportRequest",
+   "RequestOptions",
+   "SsoUpdateRequest",
+   "UmtOptions",
+   "UmtRequest",
+   "UmtV5Request",
+   "UpdateRequest",
+   "UpgradeOptions",
+   "UpgradeRequest",
+   "UpgradeRequestV3",
+   "V5ReportRequest"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/request/"
+ },
+ {
+  "package": "com.jd.security.jdguard.env",
+  "path": "com/jd/security/jdguard/env",
+  "files": 16,
+  "names": [
+   "ActivityPageTracker",
+   "CountryCodeResolver",
+   "CrsCollector",
+   "CrsReporter",
+   "EglContextHelper",
+   "EnvScanUtils",
+   "EnvironmentResultReporter",
+   "EnvironmentScanTask",
+   "IfaaKeyReader",
+   "LoginJumpTracker",
+   "MediaStoreScreenshotObserver",
+   "PageJumpReporter",
+   "SensorFeatureCollector",
+   "SkmsFingerprintReader",
+   "SoterKeyReader",
+   "TouchEventSampler"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/env/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.mta",
+  "path": "com/jingdong/jdsdk/mta",
+  "files": 16,
+  "names": [
+   "Base64Codec",
+   "ExposureRvUtils",
+   "ExposureVp2Utils",
+   "FollowEventTracker",
+   "IJDMADeliver",
+   "JDMAJDRouter",
+   "JDMAPlugin",
+   "JDMASchemaUtils",
+   "JDMATowerUtils",
+   "JDMaInterfaceParseTextOnMobileCheckModeInvoker",
+   "JDMtaCacheTable",
+   "JDMtaUtils",
+   "MtaInfoProvider",
+   "MtaSessionTracker",
+   "RequestMtaUtil",
+   "WebViewTransportRunnable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/mta/"
+ },
+ {
+  "package": "com.jd.stat.common.relinker.elf",
+  "path": "com/jd/stat/common/relinker/elf",
+  "files": 15,
+  "names": [
+   "Elf32Dynamic",
+   "Elf32Header",
+   "Elf32ProgramHeader",
+   "Elf64Dynamic",
+   "Elf64Header",
+   "Elf64ProgramHeader",
+   "ElfDynamic",
+   "ElfHeader",
+   "ElfParser",
+   "ElfProgramHeader",
+   "ElfSectionHeader",
+   "ElfSectionHeader32",
+   "ElfSectionHeader64",
+   "ElfStructureBase",
+   "MinElf"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/relinker/elf/"
+ },
+ {
+  "package": "com.jd.stat.common.utils",
+  "path": "com/jd/stat/common/utils",
+  "files": 15,
+  "names": [
+   "AesCipher",
+   "CollectionUtils",
+   "CollectionWrapper",
+   "CryptoUtils",
+   "EncryptHelper",
+   "HexXorDecryptor",
+   "JdStatLogger",
+   "JdStatPrefs",
+   "JdStatUtils",
+   "JsonBuilder",
+   "JsonStringUtils",
+   "LazyFeatureProvider",
+   "LazyLoader",
+   "RepackageDetector",
+   "SimStateIpc"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/utils/"
+ },
+ {
+  "package": "com.jingdong.common.utils.pay",
+  "path": "com/jingdong/common/utils/pay",
+  "files": 15,
+  "names": [
+   "AndroidPayConstants",
+   "CashDeskConfig",
+   "CashierDataCallBack",
+   "CashierDeskConstantBean",
+   "CashierDeskMtaIDs",
+   "DialogListener",
+   "DialogListenerX",
+   "DialogUtils",
+   "IJump",
+   "IPay",
+   "JumpUtils",
+   "PayCallBackAllListener",
+   "PayCallbackListener",
+   "PayUtils",
+   "RiskControlUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/pay/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal",
+  "path": "com/jingdong/common/utils/personal",
+  "files": 13,
+  "names": [
+   "AmountValueManager",
+   "JDPersonalConstant",
+   "JDPersonalPlatformConfigUtils",
+   "JDPersonalSharedPreferencesUtil",
+   "JDPersonalStaticConfigUtils",
+   "JDRouterPersonalUtils",
+   "PersonInfoBusinessCallback",
+   "PersonalCommonRequestParams",
+   "PersonalPermissionHelper",
+   "PersonalPreFetchUtil",
+   "PersonalStaticConfigCacheHelper",
+   "PersonalXTimeUtil",
+   "PlatformLocalStaticConfig"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/"
+ },
+ {
+  "package": "com.jd.security.jdguard.config",
+  "path": "com/jd/security/jdguard/config",
+  "files": 12,
+  "names": [
+   "ConfigFactory",
+   "ConfigLog",
+   "ConfigRequest",
+   "DynamicConfigBase",
+   "EventConfig",
+   "EventLog",
+   "InvokeConfig",
+   "InvokeRuleConfig",
+   "JdgModelBase",
+   "JdgModelFactory",
+   "JdgRequest",
+   "ScriptConfig"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/config/"
+ },
+ {
+  "package": "com.jd.stat.network",
+  "path": "com/jd/stat/network",
+  "files": 12,
+  "names": [
+   "ExceptionCodes",
+   "HttpRequest",
+   "JmaThreadPool",
+   "NetworkException",
+   "NetworkResponse",
+   "NetworkUtils",
+   "RequestStatistics",
+   "RetryPolicy",
+   "RetryQueue",
+   "RetryRequest",
+   "SyntheticCastUtil",
+   "TlsCertificateUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/network/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.constant",
+  "path": "com/jingdong/jdsdk/constant",
+  "files": 12,
+  "names": [
+   "CacheConstant",
+   "CartConstant",
+   "CartDigitalConstant",
+   "CartMtaConstant",
+   "ClickConstant",
+   "Constants",
+   "ImageConstant",
+   "JDBroadcastConstant",
+   "JDReminderConstant",
+   "JshopConst",
+   "PDConstant",
+   "UserLevel"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/constant/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.utils",
+  "path": "com/jingdong/jdsdk/network/utils",
+  "files": 12,
+  "names": [
+   "Base64",
+   "FormatUtils",
+   "HttpUiBaseHelper",
+   "HttpUtils",
+   "JDDnsUtil",
+   "JDNetworkConstant",
+   "MyCountdownTimer",
+   "NetLog",
+   "NetworkXConfig",
+   "ParamEncodeUtil",
+   "StatSharePreferenceUtil",
+   "URLParamMap"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/utils/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.internal.interfaces",
+  "path": "com/jingdong/web/sdk/internal/interfaces",
+  "files": 12,
+  "names": [
+   "ICookieSyncManager",
+   "IDongChildProcessService",
+   "IDongCoreCache",
+   "IDongCoreService",
+   "IDongWebBackForwardList",
+   "IDongWebChromeClient",
+   "IDongWebHistoryItem",
+   "IDongWebSettings",
+   "IDongWebViewBase",
+   "IDongWebViewClient",
+   "IDongWebViewRenderProcessClient",
+   "IPerfTimingRecoder"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/internal/interfaces/"
+ },
+ {
+  "package": "com.jingdong.common.utils.inter",
+  "path": "com/jingdong/common/utils/inter",
+  "files": 11,
+  "names": [
+   "BaseOverseasListener",
+   "JDInterConstant",
+   "JDInternationalUtil",
+   "JDOverseasDialogUtil",
+   "JDOverseasGuideUtil",
+   "JDOverseasModel",
+   "JDOverseasUtil",
+   "JdOverSeasCtrl",
+   "OverseasEvent",
+   "SiteChangeDialog",
+   "SiteChangeDialogCtrl"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/inter/"
+ },
+ {
+  "package": "com.jingdong.common.deeplinkhelper.imhelper",
+  "path": "com/jingdong/common/deeplinkhelper/imhelper",
+  "files": 10,
+  "names": [
+   "DDCacheUtils",
+   "DDParameterBuilder",
+   "DDProvidedUtils",
+   "DeeplinkDongDongHelper",
+   "DeeplinkJimiHelper",
+   "IpcTransferObject",
+   "JimiParameterBuilder",
+   "RecentContactEntity",
+   "RichTextUtils",
+   "SessionCallBack"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/deeplinkhelper/imhelper/"
+ },
+ {
+  "package": "com.jd.security.jdguard.scene",
+  "path": "com/jd/security/jdguard/scene",
+  "files": 9,
+  "names": [
+   "DeviceInfoSwitch",
+   "EnvScannerConfig",
+   "EvaConfigSyncTask",
+   "JdgDeviceInfoDispatcher",
+   "ScannerConfig",
+   "SceneConfig",
+   "SceneConfigBase",
+   "SceneConfigManager",
+   "StatisSceneConfig"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/scene/"
+ },
+ {
+  "package": "com.jd.stat.security.jma.send",
+  "path": "com/jd/stat/security/jma/send",
+  "files": 9,
+  "names": [
+   "AiReportSender",
+   "BusinessEventSender",
+   "DeviceDynamicInfoSender",
+   "DeviceFixInfoSender",
+   "EventSenderBase",
+   "JdStatEndpoints",
+   "JdStatEventSender",
+   "SendController",
+   "SendManager"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/jma/send/"
+ },
+ {
+  "package": "com.jd.security.jdguard.dynamic",
+  "path": "com/jd/security/jdguard/dynamic",
+  "files": 8,
+  "names": [
+   "DownloadTaskQueue",
+   "DynamicEventStore",
+   "DynamicReportTask",
+   "FpsVmChecker",
+   "JenReportClient",
+   "JenStore",
+   "ScriptDownloadQueue",
+   "ScriptVm"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/dynamic/"
+ },
+ {
+  "package": "com.jd.security.jdmp",
+  "path": "com/jd/security/jdmp",
+  "files": 8,
+  "names": [
+   "JDMP",
+   "JdmpAlertReporter",
+   "JdmpByteMessage",
+   "JdmpEncryptor",
+   "JdmpMessageCallback",
+   "JdmpStringPair",
+   "JdmpViewManager",
+   "XxTeaCipher"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdmp/"
+ },
+ {
+  "package": "com.jd.stat.common.feature.alter",
+  "path": "com/jd/stat/common/feature/alter",
+  "files": 8,
+  "names": [
+   "BluetoothUsbDeviceUtil",
+   "CdnStats",
+   "ContainerDetector",
+   "InputMethodUtil",
+   "LSPatchDetector",
+   "MultiOpenDetector",
+   "SyntheticAlterG",
+   "SyntheticAlterH"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/feature/alter/"
+ },
+ {
+  "package": "com.jingdong.common.utils.text",
+  "path": "com/jingdong/common/utils/text",
+  "files": 8,
+  "names": [
+   "OnTextScaleModeChangeListener",
+   "ScaleModeConstants",
+   "SetTextScaleModeHelper",
+   "TextScaleModeHelper",
+   "TextScaleSizeHelper",
+   "TextScaleSizeHelperKt",
+   "TextSizeObserver",
+   "TextSizeSharedPreferences"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/text/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.auraSetting",
+  "path": "com/jingdong/jdsdk/auraSetting",
+  "files": 8,
+  "names": [
+   "AuraBundleConfig",
+   "AuraBundleInfos",
+   "AuraConstants",
+   "AuraFragmentHelper",
+   "BundleSettingProvider",
+   "dWrapper",
+   "dWrapper2",
+   "dWrapper3"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/auraSetting/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.xdownloader.protocol",
+  "path": "com/jingdong/jdsdk/xdownloader/protocol",
+  "files": 8,
+  "names": [
+   "DownloadOption",
+   "IJCacheCore",
+   "PreDownloadProtocol",
+   "PriorityCategory",
+   "RequestType",
+   "ResourceRequest",
+   "ResourceResponse",
+   "TaskEntry"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/xdownloader/protocol/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.external.interfaces",
+  "path": "com/jingdong/web/sdk/external/interfaces",
+  "files": 8,
+  "names": [
+   "IDongCoreDownloadListener",
+   "IDongCoreListener",
+   "IDongCorePreInitCallback",
+   "IDongPluginCaller",
+   "IDongPluginCreator",
+   "IDongPluginModule",
+   "IDongWebViewExtension",
+   "IWebViewCallbackClient"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/external/interfaces/"
+ },
+ {
+  "package": "com.jd.security.jdguard.handler",
+  "path": "com/jd/security/jdguard/handler",
+  "files": 7,
+  "names": [
+   "ConfigHandler",
+   "EventConfigHandler",
+   "EventVersionHandler",
+   "InvokeConfigHandler",
+   "ScriptPolicyHandler",
+   "ScriptVersionHandler",
+   "UuidProvider"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/handler/"
+ },
+ {
+  "package": "com.jd.security.jdguard.provider",
+  "path": "com/jd/security/jdguard/provider",
+  "files": 7,
+  "names": [
+   "ChainedValueProvider",
+   "DeviceUuidProvider",
+   "EvalPrefs",
+   "JdgAdapter",
+   "JdgEncryptor",
+   "JdgStore",
+   "PeriodicTask"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/provider/"
+ },
+ {
+  "package": "com.jd.stat.security.jma.feature.hookdetect",
+  "path": "com/jd/stat/security/jma/feature/hookdetect",
+  "files": 7,
+  "names": [
+   "DetectResult",
+   "DetectionResult",
+   "HookCheckUtils",
+   "RootCheckUtils",
+   "RootDetectionConstants",
+   "RootPaths",
+   "VmClassLoaderFinder"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/jma/feature/hookdetect/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.http",
+  "path": "com/jingdong/jdsdk/network/http",
+  "files": 7,
+  "names": [
+   "HttpBodies",
+   "HttpClient",
+   "HttpError",
+   "HttpGroupClient",
+   "HttpRequest",
+   "HttpResponse",
+   "HttpTypes"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/http/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.adapter",
+  "path": "com/jingdong/web/sdk/adapter",
+  "files": 7,
+  "names": [
+   "DongCoreHttpAdapter",
+   "DongCoreReportAdapter",
+   "DongCoreXLogAdapter",
+   "DongDownLoadAdapter",
+   "DongJdGuardAdapter",
+   "DongMobileConfigAdapter",
+   "IDongAdapter"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/adapter/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.b",
+  "path": "com/jingdong/web/sdk/b",
+  "files": 7,
+  "names": [
+   "BroadcastReceiverDelegate",
+   "CodecHolder",
+   "DeviceInfoTask",
+   "DeviceInfoTaskHolder",
+   "DongSdkManagerIsDongCoreInvoker",
+   "IDongCoreServiceDelegate",
+   "WebViewTransportRunnable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/b/"
+ },
+ {
+  "package": "com.jd.security.jdguard.scheduler",
+  "path": "com/jd/security/jdguard/scheduler",
+  "files": 6,
+  "names": [
+   "DynamicConfigExecutor",
+   "DynamicConfigLauncher",
+   "DynamicConfigScheduler",
+   "DynamicConfigTask",
+   "JdgEventScheduler",
+   "SchedulerBootstrap"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/scheduler/"
+ },
+ {
+  "package": "com.jd.stat.common.attestation",
+  "path": "com/jd/stat/common/attestation",
+  "files": 6,
+  "names": [
+   "AttestationExtension",
+   "AttestationKeyGenerator",
+   "AttestationResult",
+   "AttestationVerifier",
+   "DeflateUtil",
+   "RevocationList"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/attestation/"
+ },
+ {
+  "package": "com.jd.stat.common.relinker",
+  "path": "com/jd/stat/common/relinker",
+  "files": 6,
+  "names": [
+   "LibraryExtractor",
+   "MissingLibraryException",
+   "ReLinker",
+   "ReLinkerInterfaces",
+   "ReLinkerLibraryLoader",
+   "SystemLibraryLoader"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/relinker/"
+ },
+ {
+  "package": "com.jd.stat.rules",
+  "path": "com/jd/stat/rules",
+  "files": 6,
+  "names": [
+   "BehaviorMonitor",
+   "ContentValuesBuilder",
+   "JsEngineBridge",
+   "RuleManager",
+   "RuleModel",
+   "RuleTypeParser"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/rules/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.config",
+  "path": "com/jingdong/jdsdk/network/config",
+  "files": 6,
+  "names": [
+   "BuildInIPBackUpConfig",
+   "CacheTimeConfig",
+   "InternalConfiguration",
+   "NetworkDispatchConfig",
+   "PlaybackBean",
+   "RuntimeConfigHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/config/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.widget",
+  "path": "com/jingdong/jdsdk/widget",
+  "files": 6,
+  "names": [
+   "ExceptionDrawable",
+   "JDToast",
+   "RemoteImageView",
+   "TextDrawable",
+   "ToastTextWidthFixer",
+   "ToastUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/widget/"
+ },
+ {
+  "package": "com.jingdong.web.sdk",
+  "path": "com/jingdong/web/sdk",
+  "files": 6,
+  "names": [
+   "BuildConfig",
+   "DongCommonCode",
+   "DongConstants",
+   "DongSdkManager",
+   "DongSettings",
+   "MultiProcessHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/"
+ },
+ {
+  "package": "com.jd.security.jdguard.fingerprint",
+  "path": "com/jd/security/jdguard/fingerprint",
+  "files": 5,
+  "names": [
+   "BluetoothChecker",
+   "DeviceContextInfo",
+   "DeviceFingerprintCollector",
+   "DeviceFingerprintUtils",
+   "DeviceInfoAccess"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/fingerprint/"
+ },
+ {
+  "package": "com.jd.security.jdguard.log",
+  "path": "com/jd/security/jdguard/log",
+  "files": 5,
+  "names": [
+   "CodecUtils",
+   "JdgLog",
+   "JdgLogger",
+   "JdgLooper",
+   "ProcessUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/log/"
+ },
+ {
+  "package": "com.jd.security.jdguard.module",
+  "path": "com/jd/security/jdguard/module",
+  "files": 5,
+  "names": [
+   "ConfigModule",
+   "ConfigModuleBase",
+   "DiUuidProvider",
+   "UpgradeModule",
+   "UuidProviderAdapter"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/module/"
+ },
+ {
+  "package": "com.jd.security.jdguard.scanner",
+  "path": "com/jd/security/jdguard/scanner",
+  "files": 5,
+  "names": [
+   "DeviceScanner",
+   "ScannerContext",
+   "ScannerParams",
+   "ScannerTaskBase",
+   "SvrtkManager"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/scanner/"
+ },
+ {
+  "package": "com.jd.security.jdguard.store",
+  "path": "com/jd/security/jdguard/store",
+  "files": 5,
+  "names": [
+   "ConfigErrorReporter",
+   "ConfigModule",
+   "ConfigStoreListener",
+   "EventHandler",
+   "EventHandlerWithVersion"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/store/"
+ },
+ {
+  "package": "com.jd.security.jdguard.uuid",
+  "path": "com/jd/security/jdguard/uuid",
+  "files": 5,
+  "names": [
+   "FileUuidProvider",
+   "JidPropertyProvider",
+   "NativeUuidProviderA",
+   "NativeUuidProviderB",
+   "ValueProvider"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/uuid/"
+ },
+ {
+  "package": "com.jd.stat.http",
+  "path": "com/jd/stat/http",
+  "files": 5,
+  "names": [
+   "JMAHttpError",
+   "JMAHttpHelper",
+   "JMAHttpManager",
+   "JMAHttpRequest",
+   "JMAHttpResponse"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/http/"
+ },
+ {
+  "package": "com.jingdong.common.utils.mta.base",
+  "path": "com/jingdong/common/utils/mta/base",
+  "files": 5,
+  "names": [
+   "CommonMtaInterface",
+   "CommonMtaLifecycleBridge",
+   "JdPersonalMtaExposureBridge",
+   "JdPersonalMtaInterface",
+   "MtaLifecycleObserver"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/mta/base/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.mta.param",
+  "path": "com/jingdong/jdsdk/mta/param",
+  "files": 5,
+  "names": [
+   "JDMASpmBean",
+   "MtaClickParam",
+   "MtaExposureParam",
+   "MtaPvParam",
+   "TrafficMapParam"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/mta/param/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.c",
+  "path": "com/jingdong/web/sdk/c",
+  "files": 5,
+  "names": [
+   "WebSdkCounter",
+   "WebSdkEnvironment",
+   "WebSdkInitializer",
+   "WebViewTransportRunnable",
+   "WebViewTransportRunnable2"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/c/"
+ },
+ {
+  "package": "com.jd.security.jdguard.engine",
+  "path": "com/jd/security/jdguard/engine",
+  "files": 4,
+  "names": [
+   "EvaCallbackBridge",
+   "EvaEngineContext",
+   "JdGuardManager",
+   "JdGuardSigner"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/engine/"
+ },
+ {
+  "package": "com.jd.security.jdguard.sdk",
+  "path": "com/jd/security/jdguard/sdk",
+  "files": 4,
+  "names": [
+   "JdGuardConfig",
+   "JdGuardInitializer",
+   "JdGuardSdk",
+   "JdGuardSettings"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/sdk/"
+ },
+ {
+  "package": "com.jd.stat.common.callback",
+  "path": "com/jd/stat/common/callback",
+  "files": 4,
+  "names": [
+   "CallbackPredicate",
+   "DataCallback",
+   "JDRouterCallback",
+   "JmaCallback"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/callback/"
+ },
+ {
+  "package": "com.jd.stat.security.v8",
+  "path": "com/jd/stat/security/v8",
+  "files": 4,
+  "names": [
+   "V8ArrayWrapper",
+   "V8Callback",
+   "V8Engine",
+   "V8ObjectWrapper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/v8/"
+ },
+ {
+  "package": "com.jingdong.common.network.encrypt",
+  "path": "com/jingdong/common/network/encrypt",
+  "files": 4,
+  "names": [
+   "EncryptBodyController",
+   "EncryptHeaderController",
+   "EncryptStatParamController",
+   "EncryptTool"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/network/encrypt/"
+ },
+ {
+  "package": "com.jingdong.common.utils.adapter",
+  "path": "com/jingdong/common/utils/adapter",
+  "files": 4,
+  "names": [
+   "ImageLoader",
+   "MyBitmapDrawable",
+   "SimpleImageProcessor",
+   "UIRunnable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/adapter/"
+ },
+ {
+  "package": "com.jingdong.common.utils.monitor.core",
+  "path": "com/jingdong/common/utils/monitor/core",
+  "files": 4,
+  "names": [
+   "BaseCoreMonitor",
+   "CoreMonitor",
+   "CoreMonitorHelper",
+   "ICoreMonitor"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/monitor/core/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.dark",
+  "path": "com/jingdong/common/utils/personal/dark",
+  "files": 4,
+  "names": [
+   "PersonalDarkColorResourceIds",
+   "PersonalDarkColors",
+   "PersonalDarkColorsKt",
+   "PersonalDarkHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/dark/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe.protocol",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe/protocol",
+  "files": 4,
+  "names": [
+   "IBusinessRule",
+   "IDataAssembly",
+   "OnBaseConfigurationChangeListener",
+   "OnBaseScrollChangeListener"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/protocol/"
+ },
+ {
+  "package": "com.jingdong.common.utils.rx.internal.concurrent",
+  "path": "com/jingdong/common/utils/rx/internal/concurrent",
+  "files": 4,
+  "names": [
+   "IOPriorityQueue",
+   "IOTaskPriorityType",
+   "IOThreadPool",
+   "IThreadPool"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/rx/internal/concurrent/"
+ },
+ {
+  "package": "com.jingdong.common.utils.security",
+  "path": "com/jingdong/common/utils/security",
+  "files": 4,
+  "names": [
+   "JDAesCrypto",
+   "JDKeyStore",
+   "JDUUIDEncHelper",
+   "SaltGenerator"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/security/"
+ },
+ {
+  "package": "com.jingdong.jdsdk",
+  "path": "com/jingdong/jdsdk",
+  "files": 4,
+  "names": [
+   "GlobalEnvConfig",
+   "IPlatformEnv",
+   "JDSoftReference",
+   "JdSdk"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.config",
+  "path": "com/jingdong/jdsdk/config",
+  "files": 4,
+  "names": [
+   "CacheTimeConfig",
+   "Configuration",
+   "HostConfig",
+   "HostConstants"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/config/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.db.entry",
+  "path": "com/jingdong/jdsdk/network/db/entry",
+  "files": 4,
+  "names": [
+   "CacheFile",
+   "CacheFileTable",
+   "UnExcuteFunction",
+   "UnExcuteFunctionTable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/db/entry/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.dispatch",
+  "path": "com/jingdong/jdsdk/network/dispatch",
+  "files": 4,
+  "names": [
+   "NetworkDispatcher",
+   "QosScheduler",
+   "RequestContext",
+   "RequestFactory"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/dispatch/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.executor",
+  "path": "com/jingdong/jdsdk/network/executor",
+  "files": 4,
+  "names": [
+   "AdRequestExecutor",
+   "ApiRequestExecutor",
+   "DownloadRequestExecutor",
+   "RequestExecutor"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/executor/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network.performance",
+  "path": "com/jingdong/jdsdk/network/performance",
+  "files": 4,
+  "names": [
+   "BaseEventListenerFactory",
+   "Metrics",
+   "NetPerformanceReporter",
+   "OkHttpEventListenerFactory"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/performance/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.d",
+  "path": "com/jingdong/web/sdk/d",
+  "files": 4,
+  "names": [
+   "WebSdkMarker",
+   "WebSdkMarkerImpl",
+   "WebViewErrorToken",
+   "WebViewEventQueue"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/d/"
+ },
+ {
+  "package": "com.jd.security.jdguard.body",
+  "path": "com/jd/security/jdguard/body",
+  "files": 3,
+  "names": [
+   "JdgBodyProvider",
+   "JdgDeviceInfoBridge",
+   "SvrtkConfigListener"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/body/"
+ },
+ {
+  "package": "com.jd.security.jdguard.device",
+  "path": "com/jd/security/jdguard/device",
+  "files": 3,
+  "names": [
+   "DlbConfigManager",
+   "JdGuardDeviceInfoManager",
+   "UmidManager"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/device/"
+ },
+ {
+  "package": "com.jd.security.jdguard.stat",
+  "path": "com/jd/security/jdguard/stat",
+  "files": 3,
+  "names": [
+   "EvaCallbackReporter",
+   "EvaEventStat",
+   "EvaStage"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/stat/"
+ },
+ {
+  "package": "com.jd.stat.common.kit.devproperties",
+  "path": "com/jd/stat/common/kit/devproperties",
+  "files": 3,
+  "names": [
+   "BootloaderPropertyDetector",
+   "PropertyAreaReader",
+   "PropertyReader"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/kit/devproperties/"
+ },
+ {
+  "package": "com.jingdong.common.guard",
+  "path": "com/jingdong/common/guard",
+  "files": 3,
+  "names": [
+   "JDGuardHelper",
+   "JDGuardInitializer",
+   "JDSTBroadCastReceiver"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/guard/"
+ },
+ {
+  "package": "com.jingdong.common.utils.base",
+  "path": "com/jingdong/common/utils/base",
+  "files": 3,
+  "names": [
+   "ArchFloatingView",
+   "BaseArchUtil",
+   "LargeScreenOrientationUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/base/"
+ },
+ {
+  "package": "com.jingdong.common.utils.mta",
+  "path": "com/jingdong/common/utils/mta",
+  "files": 3,
+  "names": [
+   "LibMtaExtensionsKt",
+   "MtaReportHelper",
+   "SimpleMtaUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/mta/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.extensions",
+  "path": "com/jingdong/common/utils/personal/extensions",
+  "files": 3,
+  "names": [
+   "LogExtensionsKt",
+   "ReflectExtensionsKt",
+   "ViewChildrenSequenceKt"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/extensions/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe",
+  "files": 3,
+  "names": [
+   "BaseFloorPlatformActivity",
+   "BaseFloorPlatformFragment",
+   "GridLayoutManagerWrapper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.xdownloader",
+  "path": "com/jingdong/jdsdk/xdownloader",
+  "files": 3,
+  "names": [
+   "JCache",
+   "NativeResourceHandlerDelegate",
+   "NativeUnifiedResourceLoader"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/xdownloader/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.f",
+  "path": "com/jingdong/web/sdk/f",
+  "files": 3,
+  "names": [
+   "CookieManagerHolder",
+   "IWebViewCallbackClientDelegate",
+   "WebStorageFactory"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/f/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.utils",
+  "path": "com/jingdong/web/sdk/utils",
+  "files": 3,
+  "names": [
+   "DelegateUtil",
+   "DongSigninHelper",
+   "XLog"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/utils/"
+ },
+ {
+  "package": "com.jd.security.jdguard.http",
+  "path": "com/jd/security/jdguard/http",
+  "files": 2,
+  "names": [
+   "HttpClient",
+   "HttpHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/http/"
+ },
+ {
+  "package": "com.jd.security.jdguard.net",
+  "path": "com/jd/security/jdguard/net",
+  "files": 2,
+  "names": [
+   "EvaNetClient",
+   "JdgReportNetty"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/net/"
+ },
+ {
+  "package": "com.jd.security.jdguard.sign",
+  "path": "com/jd/security/jdguard/sign",
+  "files": 2,
+  "names": [
+   "JdGuardSignPipeline",
+   "SignRequestBase"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/sign/"
+ },
+ {
+  "package": "com.jd.stat.bot",
+  "path": "com/jd/stat/bot",
+  "files": 2,
+  "names": [
+   "BlogUtil",
+   "BotDetector"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/bot/"
+ },
+ {
+  "package": "com.jd.stat.dlc",
+  "path": "com/jd/stat/dlc",
+  "files": 2,
+  "names": [
+   "DlcBridgeManager",
+   "JmadlcBridge"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/dlc/"
+ },
+ {
+  "package": "com.jd.stat.security.hiddenapi",
+  "path": "com/jd/stat/security/hiddenapi",
+  "files": 2,
+  "names": [
+   "HiddenApiBridge",
+   "NativeByPassBridge"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/hiddenapi/"
+ },
+ {
+  "package": "com.jingdong.common.deeplinkhelper.unittransform",
+  "path": "com/jingdong/common/deeplinkhelper/unittransform",
+  "files": 2,
+  "names": [
+   "IPhoneOrFlowCharge",
+   "UnitTransformHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/deeplinkhelper/unittransform/"
+ },
+ {
+  "package": "com.jingdong.common.utils.caas",
+  "path": "com/jingdong/common/utils/caas",
+  "files": 2,
+  "names": [
+   "CaasInitListener",
+   "CaasKitHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/caas/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform",
+  "path": "com/jingdong/common/utils/personal/platform",
+  "files": 2,
+  "names": [
+   "IPersonalPlatformHttp",
+   "JDPersonalPlatformHttp"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe.adapter",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe/adapter",
+  "files": 2,
+  "names": [
+   "BaseFloorPlatformAdapter",
+   "SimpleFloorPlatformAdapter"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/adapter/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe.impl",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe/impl",
+  "files": 2,
+  "names": [
+   "FloorPlatformBusinessHandler",
+   "FloorPlatformFloorManagerProxy"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/impl/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe.tn",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe/tn",
+  "files": 2,
+  "names": [
+   "MarketTNConstant",
+   "NewMarketTNFloor"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/tn/"
+ },
+ {
+  "package": "com.jingdong.common.utils.pre.task",
+  "path": "com/jingdong/common/utils/pre/task",
+  "files": 2,
+  "names": [
+   "ITask",
+   "PreTask"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/pre/task/"
+ },
+ {
+  "package": "com.jingdong.common.utils.pre.utils",
+  "path": "com/jingdong/common/utils/pre/utils",
+  "files": 2,
+  "names": [
+   "PersonalPreUtils",
+   "PreReadWriteLockUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/pre/utils/"
+ },
+ {
+  "package": "com.jingdong.common.utils.rx.internal.schedulers",
+  "path": "com/jingdong/common/utils/rx/internal/schedulers",
+  "files": 2,
+  "names": [
+   "IOExecutorSchedulerWorker",
+   "IOSchedulers"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/rx/internal/schedulers/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.auth",
+  "path": "com/jingdong/jdsdk/auth",
+  "files": 2,
+  "names": [
+   "BASE64Encoder",
+   "CharacterEncoder"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/auth/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.depend",
+  "path": "com/jingdong/jdsdk/depend",
+  "files": 2,
+  "names": [
+   "DependUtil",
+   "Idepend"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/depend/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.login",
+  "path": "com/jingdong/jdsdk/login",
+  "files": 2,
+  "names": [
+   "ILoginUserTemp",
+   "LoginUserHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/login/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.network",
+  "path": "com/jingdong/jdsdk/network",
+  "files": 2,
+  "names": [
+   "JDHttpTookit",
+   "NetworkService"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/network/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.secure",
+  "path": "com/jingdong/jdsdk/secure",
+  "files": 2,
+  "names": [
+   "Base64",
+   "DesUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/secure/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.e",
+  "path": "com/jingdong/web/sdk/e",
+  "files": 2,
+  "names": [
+   "WebViewTransportRunnable",
+   "WebViewTransportRunnable2"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/e/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.external.plugin",
+  "path": "com/jingdong/web/sdk/external/plugin",
+  "files": 2,
+  "names": [
+   "DongPluginSurfaceModule",
+   "DongPluginViewModule"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/external/plugin/"
+ },
+ {
+  "package": "com.jd.security.ccc.honor",
+  "path": "com/jd/security/ccc/honor",
+  "files": 1,
+  "names": [
+   "HonorTz"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/ccc/honor/"
+ },
+ {
+  "package": "com.jd.security.jdguard.core",
+  "path": "com/jd/security/jdguard/core",
+  "files": 1,
+  "names": [
+   "Bridge"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/core/"
+ },
+ {
+  "package": "com.jd.security.jdguard.eva.scanner.env",
+  "path": "com/jd/security/jdguard/eva/scanner/env",
+  "files": 1,
+  "names": [
+   "SSOReceiver"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/security/jdguard/eva/scanner/env/"
+ },
+ {
+  "package": "com.jd.stat.common.utils.entity",
+  "path": "com/jd/stat/common/utils/entity",
+  "files": 1,
+  "names": [
+   "NewPackageInfo"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/common/utils/entity/"
+ },
+ {
+  "package": "com.jd.stat.security.jma",
+  "path": "com/jd/stat/security/jma",
+  "files": 1,
+  "names": [
+   "JMA"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/jma/"
+ },
+ {
+  "package": "com.jd.stat.security.trackorder",
+  "path": "com/jd/stat/security/trackorder",
+  "files": 1,
+  "names": [
+   "TrackOrder"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jd/stat/security/trackorder/"
+ },
+ {
+  "package": "com.jingdong.common.utils.bmode",
+  "path": "com/jingdong/common/utils/bmode",
+  "files": 1,
+  "names": [
+   "JDBModeH5Utils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/bmode/"
+ },
+ {
+  "package": "com.jingdong.common.utils.elder",
+  "path": "com/jingdong/common/utils/elder",
+  "files": 1,
+  "names": [
+   "JDElderModeH5Utils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/elder/"
+ },
+ {
+  "package": "com.jingdong.common.utils.http",
+  "path": "com/jingdong/common/utils/http",
+  "files": 1,
+  "names": [
+   "MultiRequestTokenHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/http/"
+ },
+ {
+  "package": "com.jingdong.common.utils.mta.controller",
+  "path": "com/jingdong/common/utils/mta/controller",
+  "files": 1,
+  "names": [
+   "ExposeOnlyOnceController"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/mta/controller/"
+ },
+ {
+  "package": "com.jingdong.common.utils.mta.imp",
+  "path": "com/jingdong/common/utils/mta/imp",
+  "files": 1,
+  "names": [
+   "AbstractMtaUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/mta/imp/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.fold",
+  "path": "com/jingdong/common/utils/personal/fold",
+  "files": 1,
+  "names": [
+   "PersonalFoldManager"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/fold/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.floorframe.base",
+  "path": "com/jingdong/common/utils/personal/platform/floorframe/base",
+  "files": 1,
+  "names": [
+   "BaseMarketFloorData"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/floorframe/base/"
+ },
+ {
+  "package": "com.jingdong.common.utils.personal.platform.impl",
+  "path": "com/jingdong/common/utils/personal/platform/impl",
+  "files": 1,
+  "names": [
+   "JDPersonalPlatformHttpProxy"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/personal/platform/impl/"
+ },
+ {
+  "package": "com.jingdong.common.utils.pre",
+  "path": "com/jingdong/common/utils/pre",
+  "files": 1,
+  "names": [
+   "PersonalPreLoader"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/pre/"
+ },
+ {
+  "package": "com.jingdong.common.utils.rx",
+  "path": "com/jingdong/common/utils/rx",
+  "files": 1,
+  "names": [
+   "PersonalIOScheduler"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/rx/"
+ },
+ {
+  "package": "com.jingdong.common.utils.rx.internal",
+  "path": "com/jingdong/common/utils/rx/internal",
+  "files": 1,
+  "names": [
+   "IBaseWork"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/rx/internal/"
+ },
+ {
+  "package": "com.jingdong.common.utils.wm",
+  "path": "com/jingdong/common/utils/wm",
+  "files": 1,
+  "names": [
+   "PersonalWMUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/common/utils/wm/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.cronet",
+  "path": "com/jingdong/jdsdk/cronet",
+  "files": 1,
+  "names": [
+   "NetworkQualityHelper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/cronet/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.db",
+  "path": "com/jingdong/jdsdk/db",
+  "files": 1,
+  "names": [
+   "IJdTable"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/db/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.image",
+  "path": "com/jingdong/jdsdk/image",
+  "files": 1,
+  "names": [
+   "JDFrescoUtils"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/image/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.nqe",
+  "path": "com/jingdong/jdsdk/nqe",
+  "files": 1,
+  "names": [
+   "NetworkQualityDetector"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/nqe/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.pandora",
+  "path": "com/jingdong/jdsdk/pandora",
+  "files": 1,
+  "names": [
+   "CronetBundleBridge"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/pandora/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.push",
+  "path": "com/jingdong/jdsdk/push",
+  "files": 1,
+  "names": [
+   "JDBPushServiceModule"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/push/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.res",
+  "path": "com/jingdong/jdsdk/res",
+  "files": 1,
+  "names": [
+   "StringUtil"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/res/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.utils.cache",
+  "path": "com/jingdong/jdsdk/utils/cache",
+  "files": 1,
+  "names": [
+   "GlobalImageCache"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/utils/cache/"
+ },
+ {
+  "package": "com.jingdong.jdsdk.widget.context",
+  "path": "com/jingdong/jdsdk/widget/context",
+  "files": 1,
+  "names": [
+   "ContextSafeWrapper"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/jdsdk/widget/context/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.internal.load",
+  "path": "com/jingdong/web/sdk/internal/load",
+  "files": 1,
+  "names": [
+   "DongCoreLoadResult"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/internal/load/"
+ },
+ {
+  "package": "com.jingdong.web.sdk.services",
+  "path": "com/jingdong/web/sdk/services",
+  "files": 1,
+  "names": [
+   "DongChildProcessService"
+  ],
+  "url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable/com/jingdong/web/sdk/services/"
+ }
+]

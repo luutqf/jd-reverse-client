@@ -18,6 +18,7 @@
   <nav id="tabs">
     <button data-view="dashboard" class="active">仪表盘</button>
     <button data-view="packages">包清单</button>
+    <button data-view="java">Java 源码</button>
     <button data-view="mapping">包名映射</button>
     <button data-view="index">语义化索引</button>
     <button data-view="docs">文档</button>
@@ -70,6 +71,19 @@
       </table>
     </div>
     <button id="pkgMore" class="more">加载更多</button>
+  </section>
+
+  <section id="view-java" class="view">
+    <div class="toolbar">
+      <input id="javaSearch" type="search" placeholder="搜索 Java 包…">
+      <span id="javaCount" class="muted"></span>
+    </div>
+    <div class="table-wrap">
+      <table id="javaTable">
+        <thead><tr><th>包（readable/）</th><th>java 文件</th><th>类名</th><th>仓库</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </section>
 
   <section id="view-mapping" class="view">

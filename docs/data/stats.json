@@ -4,9 +4,9 @@
   "url": "https://github.com/luutqf/jd-reverse",
   "branch": "main",
   "last_commit": {
-   "hash": "a30f053",
-   "message": "工程: 第 7 期 R1——JDG 混淆包名语义化还原（22 包 → com.jd.security.jdguard.*）+ 全量包清单",
-   "date": "2026-12-13 10:07:00 +0800"
+   "hash": "0e02562",
+   "message": "工程: 第 7 期 R2——配套客户端 jd-reverse-client 发布（GitHub Pages 在线管理还原成果）",
+   "date": "2026-12-13 10:09:54 +0800"
   }
  },
  "generated_by": "jd-reverse-client/export_data.py",
@@ -28,5 +28,16 @@
   "readable/INDEX.md 条目": "781",
   "docs/READABILITY.md 批次": "482",
   "reports/ROUNDS.md 轮次": "558"
+ },
+ "code": {
+  "java": 1362,
+  "java_packages": 142,
+  "java_docs": 70,
+  "repo": "https://github.com/luutqf/jd-reverse-client/tree/main/readable"
+ },
+ "client_repo": {
+  "name": "jd-reverse-client",
+  "url": "https://github.com/luutqf/jd-reverse-client",
+  "readable_url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable"
  }
 }

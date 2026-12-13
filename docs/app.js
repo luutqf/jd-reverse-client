@@ -5,8 +5,10 @@ const state = {
   mapping: [],
   index: [],
   docs: [],
+  javaPackages: [],
   pkgView: { query: '', status: '', sort: 'class_count', limit: 100 },
   idxView: { query: '', limit: 100 },
+  javaView: { query: '' },
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -25,11 +27,12 @@ async function loadJSON(name) {
 
 async function loadAll() {
   try {
-    const [stats, packages, mapping, index, docs] = await Promise.all([
+    const [stats, packages, mapping, index, docs, javaPackages] = await Promise.all([
       loadJSON('stats.json'), loadJSON('packages.json'),
       loadJSON('mapping.json'), loadJSON('index.json'), loadJSON('docs.json'),
+      loadJSON('java_packages.json'),
     ]);
-    Object.assign(state, { stats, packages, mapping, index, docs });
+    Object.assign(state, { stats, packages, mapping, index, docs, javaPackages });
     renderAll();
     setStatus('');
   } catch (e) {
@@ -52,6 +55,7 @@ function setStatus(msg) {
 function renderAll() {
   renderDashboard();
   renderPackages();
+  renderJava();
   renderMapping();
   renderIndex();
   renderDocs();
@@ -71,6 +75,7 @@ function renderDashboard() {
     ['INDEX 条目', s.index_rows, '语义化索引条目'],
     ['批次 / 轮次', `${s.docs_batches} / ${s.rounds}`, 'READABILITY 批次 / ROUNDS 轮次'],
     ['NATIVE 小节', s.native_sections, '逆向笔记 §10.x'],
+    ['Java 源码包', (s.code && s.code.java_packages) || '—', '本地 readable/ 包数（含 Java 还原源码）'],
   ];
   const wrap = $('#statCards');
   wrap.innerHTML = '';
@@ -110,6 +115,32 @@ function renderDashboard() {
   for (const k of keys) {
     if (k in cv) cov.append(el('div', 'k', k), el('div', 'v', cv[k]));
   }
+}
+
+/* ---------- Java 源码 ---------- */
+function renderJava() {
+  const q = state.javaView.query.toLowerCase();
+  let rows = state.javaPackages.slice();
+  if (q) rows = rows.filter((p) => p.path.toLowerCase().includes(q) || p.package.toLowerCase().includes(q));
+  const tbody = $('#javaTable tbody');
+  tbody.innerHTML = '';
+  for (const p of rows) {
+    const tr = el('tr');
+    const tdp = el('td', 'mono');
+    const a = el('a', '', p.path || p.package);
+    a.href = p.url; a.target = '_blank'; a.rel = 'noreferrer';
+    tdp.append(a);
+    tr.append(tdp);
+    tr.append(el('td', 'mono', String(p.files)));
+    tr.append(el('td', 'mono', p.names.slice(0, 6).join(', ') + (p.names.length > 6 ? ' …' : '')));
+    const repo = el('td');
+    const link = el('a', '', '查看');
+    link.href = p.url; link.target = '_blank'; link.rel = 'noreferrer';
+    repo.append(link);
+    tr.append(repo);
+    tbody.append(tr);
+  }
+  $('#javaCount').textContent = `共 ${rows.length} 个包 / ${rows.reduce((n, p) => n + p.files, 0)} 个 java 文件`;
 }
 
 /* ---------- 包清单 ---------- */
@@ -274,6 +305,10 @@ function bindEvents() {
     renderIndex();
   });
   $('#docSearch').addEventListener('input', renderDocs);
+  $('#javaSearch').addEventListener('input', (e) => {
+    state.javaView.query = e.target.value.trim();
+    renderJava();
+  });
 }
 
 document.addEventListener('DOMContentLoaded', () => {

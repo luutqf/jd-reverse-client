@@ -1,0 +1,102 @@
+# feature.e 简单 Provider 类（93 项）
+
+> `map.put(key, new X())` 形式的 provider：类 X 实现 `d.a()` 返回取值。
+> 与 REGISTERED_FIELDS.md 的「简单 provider」行对应。
+
+| # | 字段 key | provider 类 | a() 返回 |
+|---|---|---|---|
+| 1 | `clienttime` | `m6` | `com.jd.stat.common.utils.o.a()` |
+| 2 | `hasSDcard` | `w` | `Boolean.valueOf(com.jd.stat.common.t.J())` |
+| 3 | `isQEmuDriverExist` | `i0` | `Boolean.valueOf(com.jd.stat.common.t.d())` |
+| 4 | `isPipeExist` | `v0` | `Boolean.valueOf(com.jd.stat.common.t.c())` |
+| 5 | `NoStockRecommendHead.DEVICE` | `r2` | `BaseInfo.getDeviceName()` |
+| 6 | `display` | `d3` | `BaseInfo.getOSName()` |
+| 7 | `TencentLocationListener.RADIO` | `b5` | `com.jd.stat.common.t.N()` |
+| 8 | `sdCid` | `k5` | `com.jd.stat.common.t.D()` |
+| 9 | `wifiMac` | `n5` | `BaseInfo.getWifiMacAddress()` |
+| 10 | `maxCpuFrequency` | `r5` | `com.jd.stat.common.t.o()` |
+| 11 | `minCpuFrequency` | `s5` | `com.jd.stat.common.t.p()` |
+| 12 | `cpuType` | `t5` | `com.jd.stat.common.t.q()` |
+| 13 | `sensors` | `y5` | `com.jd.stat.common.t.O()` |
+| 14 | `buildInfo` | `z5` | `com.jd.stat.common.t.l()` |
+| 15 | `ipAddress` | `b6` | `com.jd.stat.common.t.y()` |
+| 16 | `deviceName` | `r2` | `BaseInfo.getDeviceName()` |
+| 17 | `currentTime` | `m6` | `com.jd.stat.common.utils.o.a()` |
+| 18 | `serial` | `o6` | `BaseInfo.getHardwareSerialNo()` |
+| 19 | `physicalCpu` | `r6` | `Integer.valueOf(com.jd.stat.common.t.r())` |
+| 20 | `isRoot` | `t6` | `Boolean.valueOf(com.jd.stat.common.t.L())` |
+| 21 | `fileAbnormal` | `a7` | `com.jd.stat.security.jma.feature.hookdetect.b.n()` |
+| 22 | `hxxa` | `c7` | `com.jd.stat.security.jma.feature.hookdetect.b.m()` |
+| 23 | `proxyInfo` | `f7` | `com.jd.stat.common.t.B()` |
+| 24 | `vapp` | `z7` | `com.jd.stat.common.process.a.a()` |
+| 25 | `abi` | `a8` | `com.jd.stat.common.y.a()` |
+| 26 | `fcgn` | `h8` | `com.jd.stat.common.i.d()` |
+| 27 | `oaid` | `k8` | `com.jd.stat.security.g.o()` |
+| 28 | `opt` | `l8` | `com.jd.stat.common.a0.b()` |
+| 29 | `fet` | `m8` | `com.jd.stat.common.a0.a()` |
+| 30 | `sb` | `y8` | `BaseInfo.getDeviceManufacture()` |
+| 31 | `slan` | `u9` | `com.jd.stat.common.s.a()` |
+| 32 | `ulan` | `fa` | `com.jd.stat.common.s.b()` |
+| 33 | `pex` | `qa` | `com.jd.stat.common.p.c()` |
+| 34 | `ppac` | `bb` | `com.jd.stat.common.p.d()` |
+| 35 | `tnt` | `mb` | `com.jd.stat.common.p.a()` |
+| 36 | `ssp` | `n1` | `com.jd.stat.common.c.d()` |
+| 37 | `mcmt` | `y1` | `com.jd.stat.common.c.c()` |
+| 38 | `rm` | `j2` | `com.jd.stat.common.t.C()` |
+| 39 | `xtbb` | `f3` | `com.jd.stat.common.t.G()` |
+| 40 | `gmsl` | `n4` | `com.jd.stat.common.d.e()` |
+| 41 | `rmdv` | `f6` | `com.jd.stat.common.t.x()` |
+| 42 | `drmuuid` | `x7` | `com.jd.stat.common.c0.b()` |
+| 43 | `wef` | `o8` | `com.jd.stat.common.c0.h()` |
+| 44 | `fmd` | `p8` | `com.jd.stat.common.c0.d()` |
+| 45 | `frmd` | `q8` | `com.jd.stat.common.c0.e()` |
+| 46 | `vlmd` | `r8` | `com.jd.stat.common.c0.i()` |
+| 47 | `slf` | `t8` | `com.jd.stat.common.c0.g()` |
+| 48 | `fuio` | `v8` | `com.jd.stat.common.k.b()` |
+| 49 | `cbmi` | `z8` | `com.jd.stat.common.k.a()` |
+| 50 | `dbum` | `c9` | `com.jd.stat.common.j.c()` |
+| 51 | `dwph` | `g9` | `com.jd.stat.common.t.E()` |
+| 52 | `dxqi` | `h9` | `com.jd.stat.common.t.v()` |
+| 53 | `eknm` | `m9` | `com.jd.stat.common.d.r()` |
+| 54 | `empo` | `n9` | `com.jd.stat.common.t.K()` |
+| 55 | `fhiw` | `o9` | `com.jd.stat.common.kit.devproperties.b.c()` |
+| 56 | `ggif` | `p9` | `com.jd.stat.common.j.f()` |
+| 57 | `ghjg` | `r9` | `com.jd.stat.common.j.e()` |
+| 58 | `glnk` | `v9` | `com.jd.stat.common.c0.c()` |
+| 59 | `gmol` | `w9` | `com.jd.stat.common.d.j()` |
+| 60 | `feft` | `y9` | `com.jd.stat.security.jma.feature.hookdetect.d.e()` |
+| 61 | `fbcq` | `z9` | `com.jd.stat.security.jma.feature.hookdetect.b.h()` |
+| 62 | `fxym` | `aa` | `com.jd.stat.common.d.l()` |
+| 63 | `ffgv` | `ba` | `NativeInfo.getProcSelfexe()` |
+| 64 | `kttb` | `ga` | `com.jd.stat.common.t.A()` |
+| 65 | `cpuFrequency` | `na` | `com.jd.stat.common.t.n()` |
+| 66 | `debug` | `ra` | `com.jd.stat.common.h.c()` |
+| 67 | `socket` | `ua` | `com.jd.stat.common.process.c.a()` |
+| 68 | `jjk` | `ib` | `com.jd.stat.common.c0.a()` |
+| 69 | `jms` | `kb` | `com.jd.stat.common.j.b()` |
+| 70 | `bwzi` | `lb` | `com.jd.stat.common.w.n()` |
+| 71 | `bazs` | `x` | `com.jd.stat.common.w.m()` |
+| 72 | `awel` | `a0` | `com.jd.stat.common.p.b()` |
+| 73 | `ejml` | `m0` | `com.jd.stat.common.d.p()` |
+| 74 | `kuuc` | `a1` | `com.jd.stat.common.g.b()` |
+| 75 | `jqoo` | `d1` | `com.jd.stat.common.w.w()` |
+| 76 | `jrpp` | `e1` | `com.jd.stat.common.w.i()` |
+| 77 | `hdfg` | `i1` | `DeviceFingerprint.d()` |
+| 78 | `ovwy` | `j1` | `NativeInfo.getUnidbgDetect()` |
+| 79 | `pbhi` | `k1` | `com.jd.stat.common.t.g()` |
+| 80 | `pcil` | `l1` | `com.jd.stat.common.t.h()` |
+| 81 | `pemn` | `o1` | `n.a()` |
+| 82 | `sus_unix_socket` | `p1` | `com.jd.stat.common.feature.alter.f.b()` |
+| 83 | `req_info` | `v1` | `com.jd.stat.network.d.a()` |
+| 84 | `UnionConstants.BUNDLE_REFER` | `z1` | `com.jd.stat.security.g.t()` |
+| 85 | `lmpq` | `d2` | `com.jd.stat.common.w.o()` |
+| 86 | `qbht` | `e2` | `com.jd.stat.common.d.k()` |
+| 87 | `qdlv` | `g2` | `com.jd.stat.common.t.s()` |
+| 88 | `qciu` | `h2` | `com.jd.stat.common.feature.alter.a.a()` |
+| 89 | `qipa` | `o2` | `com.jd.stat.common.t.i()` |
+| 90 | `qnsd` | `p2` | `com.jd.stat.security.g.i()` |
+| 91 | `qlqb` | `v2` | `com.jd.stat.common.feature.alter.f.a()` |
+| 92 | `qote` | `w2` | `com.jd.stat.common.t.z()` |
+| 93 | `qmrc` | `x2` | `com.jd.stat.common.t.e()` |
+
+总计：**93** 项。

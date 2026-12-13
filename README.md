@@ -10,6 +10,9 @@
 
 ## 功能
 
+- **Java 还原源码**：仓库内置 `readable/`（**1,362 个 Java 文件 / 142 个包**，来自于 jd-reverse 的语义化还原：
+  JDG SDK、JD Stat、登录/路由/网络栈等），可直接在 GitHub 浏览；
+- **Java 源码视图**：客户端内按包浏览 Java 文件数、类名并跳转仓库；
 - **仪表盘**：混淆包总数、类总数、已还原包、readable Java 数、INDEX 条目、批次/轮次统计、还原进度条；
 - **包清单**：1483 个混淆包全量列表，支持搜索 / 状态筛选 / 排序；行内展示语义包名、类数、已还原 java 数；
 - **包名映射**：22 个 JDG 混淆包 → `com.jd.security.jdguard.*` 的语义映射与说明；
@@ -20,11 +23,17 @@
 ## 快速开始
 
 ```bash
-# 1) 导出数据（默认读取同级的 ../jd-reverse）
-python3 export_data.py --repo ../jd-reverse
+# 1) 同步 Java 还原源码（从同级的 ../jd-reverse；仓库已内置一份）
+make sync
 
-# 2) 启动本地客户端
-python3 serve.py            # http://127.0.0.1:8877
+# 2) 导出仪表盘数据（读取 ../jd-reverse + 本地 readable/）
+make data
+
+# 3) 启动本地客户端
+make serve                 # http://127.0.0.1:8877
+
+# 4) Java 语法检查
+make check
 ```
 
 也可以直接打开 `docs/index.html`（需通过 HTTP 访问以加载 JSON，可用 `serve.py`）。
@@ -47,16 +56,32 @@ python3 serve.py            # http://127.0.0.1:8877
 
 ```
 jd-reverse-client/
+├── readable/           # ★ 还原后的 Java 源码（1,362 文件 / 142 包 + INDEX/映射文档）
+│   ├── com/jd/security/jdguard/…   # JDG 语义包（com.jd.security.jdguard.*）
+│   ├── com/jd/stat/…               # JD Stat 语义包
+│   ├── INDEX.md                    # 语义化索引（原类 → 路径 → 说明）
+│   └── PACKAGE_MAP.md              # 混淆包 → 语义包映射
+├── scripts/
+│   ├── sync_readable.sh            # 从 jd-reverse 同步 readable/
+│   └── check_java.sh               # Java 语法检查（javac -proc:none）
 ├── export_data.py      # 导出 jd-reverse 数据 → docs/data/*.json
 ├── manage.py           # CLI 管理（进度/搜索/包状态）
 ├── serve.py            # 本地静态服务
-├── docs/
-│   ├── index.html      # 单页客户端
-│   ├── app.js          # 视图渲染与数据加载
-│   ├── style.css       # 深色主题样式
+├── docs/               # 客户端（GitHub Pages 发布目录）
+│   ├── index.html / app.js / style.css
 │   └── data/           # 导出的 JSON（随仓库提交，便于离线/Pages 部署）
+├── Makefile            # sync / data / serve / check / lint
 └── README.md
 ```
+
+## Java 源码说明
+
+`readable/` 为 jd-reverse 的语义化还原源码副本，命名与目录结构保持与上游一致（便于对照）：
+
+- 包名已语义化（如 `com.jd.security.jdguard.fingerprint`），原混淆标识记录在 INDEX「原类」列与文件注释；
+- 源码依赖 Android SDK 与 JDG native 库（libjdg 等），属于**参考源码**，不要求在本仓库独立编译；
+- 语法检查：`./scripts/check_java.sh`（或 `make check`）；
+- 上游更新后同步：`./scripts/sync_readable.sh ../jd-reverse`（或 `make sync`）。
 
 ## 部署
 
