@@ -1,0 +1,37 @@
+{
+ "repo": {
+  "name": "jd-reverse",
+  "url": "https://github.com/luutqf/jd-reverse",
+  "branch": "main",
+  "last_commit": {
+   "hash": "b48084a",
+   "message": "工程: 第 7 期 R3——客户端内置 Java 还原源码（readable/ 1362 文件）说明同步",
+   "date": "2026-12-13 10:29:46 +0800"
+  }
+ },
+ "generated_by": "jd-reverse-client/export_data.py",
+ "obf_packages": 1474,
+ "obf_classes": 5954,
+ "restored_packages": 22,
+ "unrestored_packages": 1452,
+ "restored_ratio": 1.49,
+ "restored_java": 135,
+ "readable_java": 1362,
+ "index_rows": 781,
+ "docs_batches": 482,
+ "rounds": 558,
+ "native_sections": 90,
+ "coverage": {
+  "readable/ Java 文件": "1362",
+  "其中语义化命名类（非混淆短名）": "1361",
+  "readable/ 文档（md）": "70",
+  "readable/INDEX.md 条目": "781",
+  "docs/READABILITY.md 批次": "482",
+  "reports/ROUNDS.md 轮次": "558"
+ },
+ "client_repo": {
+  "name": "jd-reverse-client",
+  "url": "https://github.com/luutqf/jd-reverse-client",
+  "readable_url": "https://github.com/luutqf/jd-reverse-client/tree/main/readable"
+ }
+}

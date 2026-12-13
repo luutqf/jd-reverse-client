@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""从 jd-reverse 仓库导出客户端所需数据（docs/data/*.json）。
+"""从 jd-reverse 仓库导出客户端所需数据（app/src/main/assets/data/*.json）。
 
 用法：
-    python3 export_data.py --repo ../jd-reverse [--out docs/data]
+    python3 export_data.py --repo ../jd-reverse [--out app/src/main/assets/data]
 
 数据：
     stats.json     仪表盘统计
@@ -23,7 +23,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO_URL = 'https://github.com/luutqf/jd-reverse'
 CLIENT_URL = 'https://github.com/luutqf/jd-reverse-client'
 BRANCH = 'main'
-CLIENT_READABLE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'readable')
 
 
 def count_java(base):
@@ -110,29 +109,6 @@ def doc_title(path):
     return os.path.basename(path)
 
 
-def collect_java_packages(readable_dir):
-    """本地 readable/ 的 Java 包清单（包路径 → java 文件数 + 客户端仓库链接）。"""
-    pkgs = []
-    if not os.path.isdir(readable_dir):
-        return pkgs
-    for dirpath, _, files in os.walk(readable_dir):
-        java = sorted(f for f in files if f.endswith('.java'))
-        if not java:
-            continue
-        rel = os.path.relpath(dirpath, readable_dir).replace(os.sep, '/')
-        if rel == '.':
-            rel = ''
-        pkgs.append({
-            'package': rel.replace('/', '.') if rel else '(default)',
-            'path': rel,
-            'files': len(java),
-            'names': [f[:-5] for f in java],
-            'url': f'{CLIENT_URL}/tree/{BRANCH}/readable/' + (rel + '/' if rel else ''),
-        })
-    pkgs.sort(key=lambda x: (-x['files'], x['path']))
-    return pkgs
-
-
 def collect_docs(repo):
     docs = []
     for base in ['docs', 'readable', 'reports']:
@@ -158,7 +134,7 @@ def collect_docs(repo):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--repo', default=os.path.join(os.path.dirname(ROOT), 'jd-reverse'))
-    ap.add_argument('--out', default=os.path.join(ROOT, 'docs', 'data'))
+    ap.add_argument('--out', default=os.path.join(ROOT, 'app', 'src', 'main', 'assets', 'data'))
     args = ap.parse_args()
     repo = os.path.abspath(args.repo)
     if not os.path.isdir(os.path.join(repo, 'readable')):
@@ -198,14 +174,6 @@ def main():
     index = parse_index(os.path.join(repo, 'readable', 'INDEX.md'))
 
     # 统计
-    java_packages = collect_java_packages(CLIENT_READABLE)
-    code_stats = {
-        'java': sum(p['files'] for p in java_packages),
-        'java_packages': len(java_packages),
-        'java_docs': sum(1 for dp, _, fs in os.walk(CLIENT_READABLE) for f in fs if f.endswith('.md'))
-        if os.path.isdir(CLIENT_READABLE) else 0,
-        'repo': f'{CLIENT_URL}/tree/{BRANCH}/readable',
-    }
     obf_packages = len(packages)
     obf_classes = sum(p['class_count'] for p in packages)
     restored_pkgs = [p for p in packages if p['status'] == 'restored']
@@ -225,7 +193,6 @@ def main():
         'rounds': count_lines_matching(os.path.join(repo, 'reports', 'ROUNDS.md'), r'^## Round'),
         'native_sections': count_lines_matching(os.path.join(repo, 'NATIVE.md'), r'^###? 10\.\d+|^## §10\.'),
         'coverage': parse_coverage(os.path.join(repo, 'reports', 'COVERAGE.md')),
-        'code': code_stats,
         'client_repo': {'name': 'jd-reverse-client', 'url': CLIENT_URL,
                         'readable_url': f'{CLIENT_URL}/tree/{BRANCH}/readable'},
     }
@@ -238,7 +205,6 @@ def main():
         'mapping.json': mapping,
         'index.json': index,
         'docs.json': docs,
-        'java_packages.json': java_packages,
     }
     for name, data in payloads.items():
         with open(os.path.join(args.out, name), 'w', encoding='utf-8', newline='\n') as fh:

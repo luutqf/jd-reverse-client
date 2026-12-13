@@ -1,21 +1,20 @@
-.PHONY: sync data serve check lint
+.PHONY: data build install check clean
 
-# 从 jd-reverse 同步还原后的 Java 源码
-sync:
-	./scripts/sync_readable.sh ../jd-reverse
-
-# 导出仪表盘数据（读取 ../jd-reverse + 本地 readable/）
+# 从 jd-reverse 导出数据到 assets
 data:
 	python3 export_data.py --repo ../jd-reverse
 
-# 本地启动客户端
-serve:
-	python3 serve.py
+# 构建 Debug APK
+build:
+	./gradlew assembleDebug
 
-# Java 语法检查
-check:
-	./scripts/check_java.sh
+# 安装到设备
+install:
+	./gradlew installDebug
 
 # Python 语法检查
-lint:
-	python3 -m py_compile export_data.py serve.py manage.py
+check:
+	python3 -m py_compile export_data.py manage.py
+
+clean:
+	./gradlew clean
